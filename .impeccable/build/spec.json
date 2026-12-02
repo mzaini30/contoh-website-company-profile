@@ -1,0 +1,1027 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-01T22:42:45.466Z",
+  "comp": "D:\\contoh-website-company-profile\\.impeccable\\mocks\\comp-1.png",
+  "warnings": [],
+  "uncoveredInkCells": [
+    "E1",
+    "I1",
+    "J1",
+    "I5",
+    "J5",
+    "H6",
+    "H7",
+    "H8"
+  ],
+  "compSize": {
+    "width": 1376,
+    "height": 768
+  },
+  "aspect": 1.7917,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#f7f7f7",
+      "coverage": 0.7909
+    },
+    {
+      "hex": "#090909",
+      "coverage": 0.1864
+    },
+    {
+      "hex": "#b7b7b8",
+      "coverage": 0.0117
+    },
+    {
+      "hex": "#454545",
+      "coverage": 0.006
+    },
+    {
+      "hex": "#787878",
+      "coverage": 0.0051
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0423,
+      "strength": 0.6662
+    },
+    {
+      "y": 0.0845,
+      "strength": 0.7336
+    },
+    {
+      "y": 0.1268,
+      "strength": 1
+    },
+    {
+      "y": 0.2817,
+      "strength": 0.4931
+    },
+    {
+      "y": 0.3521,
+      "strength": 0.4771
+    },
+    {
+      "y": 0.3803,
+      "strength": 0.6377
+    },
+    {
+      "y": 0.4507,
+      "strength": 0.4594
+    },
+    {
+      "y": 0.4789,
+      "strength": 0.3137
+    },
+    {
+      "y": 0.5775,
+      "strength": 0.6738
+    },
+    {
+      "y": 0.6056,
+      "strength": 0.3523
+    },
+    {
+      "y": 0.6338,
+      "strength": 0.3946
+    },
+    {
+      "y": 0.6761,
+      "strength": 0.3602
+    },
+    {
+      "y": 0.7042,
+      "strength": 0.5043
+    },
+    {
+      "y": 0.7606,
+      "strength": 0.3521
+    },
+    {
+      "y": 0.8028,
+      "strength": 0.9612
+    },
+    {
+      "y": 0.831,
+      "strength": 0.4842
+    },
+    {
+      "y": 0.8873,
+      "strength": 0.4374
+    }
+  ],
+  "regions": [
+    {
+      "id": "brand-emblem",
+      "kind": "chrome",
+      "note": "2x2 square-punched geometric emblem in top-left header cell",
+      "grid": "A0:A1",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 0.1,
+        "h": 0.2
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 138,
+        "h": 154
+      },
+      "aspect": 0.8961,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9065
+        },
+        {
+          "hex": "#090909",
+          "coverage": 0.0755
+        },
+        {
+          "hex": "#b8b6b8",
+          "coverage": 0.0138
+        },
+        {
+          "hex": "#707070",
+          "coverage": 0.0042
+        }
+      ],
+      "detail": {
+        "energy": 10.6348
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "brand-wordmark",
+      "kind": "text",
+      "note": "PRAKARSA ADVISORY uppercase wordmark in header",
+      "grid": "B0:D1",
+      "coverBox": {
+        "x": 0.1,
+        "y": 0,
+        "w": 0.3,
+        "h": 0.2
+      },
+      "box": {
+        "x": 0.1003,
+        "y": 0.0313,
+        "w": 0.2616,
+        "h": 0.0625
+      },
+      "px": {
+        "x": 138,
+        "y": 24,
+        "w": 360,
+        "h": 48
+      },
+      "aspect": 7.5,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.7423
+        },
+        {
+          "hex": "#090909",
+          "coverage": 0.1765
+        },
+        {
+          "hex": "#b1b1b4",
+          "coverage": 0.0304
+        },
+        {
+          "hex": "#353537",
+          "coverage": 0.0304
+        },
+        {
+          "hex": "#737273",
+          "coverage": 0.0204
+        }
+      ],
+      "detail": {
+        "energy": 90.8122
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 15,
+          "capHeightPx": 27,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.7419,
+          "advTall": 0.7419,
+          "advX": null,
+          "gap": 0.1298,
+          "xRatio": null,
+          "stemW": 0.172,
+          "contrast": 1.0596,
+          "serif": 0.7735,
+          "densTall": 0.4886,
+          "densX": null,
+          "weight": 0.4886
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "header-divider",
+      "kind": "chrome",
+      "note": "Full-width horizontal black architectural rule below header",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0.124,
+        "w": 1,
+        "h": 0.012
+      },
+      "px": {
+        "x": 0,
+        "y": 95,
+        "w": 1376,
+        "h": 9
+      },
+      "aspect": 152.8889,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.5802
+        },
+        {
+          "hex": "#19191b",
+          "coverage": 0.2622
+        },
+        {
+          "hex": "#323138",
+          "coverage": 0.1569
+        },
+        {
+          "hex": "#c8c8c8",
+          "coverage": 0.0007
+        }
+      ],
+      "detail": {
+        "energy": 86.6997
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "nav-layanan",
+      "kind": "control",
+      "note": "LAYANAN navigation cell",
+      "grid": null,
+      "box": {
+        "x": 0.515,
+        "y": 0,
+        "w": 0.158,
+        "h": 0.13
+      },
+      "px": {
+        "x": 709,
+        "y": 0,
+        "w": 217,
+        "h": 100
+      },
+      "aspect": 2.17,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8791
+        },
+        {
+          "hex": "#0d0d0e",
+          "coverage": 0.0913
+        },
+        {
+          "hex": "#757576",
+          "coverage": 0.015
+        },
+        {
+          "hex": "#474749",
+          "coverage": 0.0077
+        },
+        {
+          "hex": "#a0a0a0",
+          "coverage": 0.0069
+        }
+      ],
+      "detail": {
+        "energy": 24.4847
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "nav-metode",
+      "kind": "control",
+      "note": "METODE navigation cell",
+      "grid": null,
+      "box": {
+        "x": 0.673,
+        "y": 0,
+        "w": 0.16,
+        "h": 0.13
+      },
+      "px": {
+        "x": 926,
+        "y": 0,
+        "w": 220,
+        "h": 100
+      },
+      "aspect": 2.2,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8692
+        },
+        {
+          "hex": "#0b0b0b",
+          "coverage": 0.0866
+        },
+        {
+          "hex": "#838385",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#4b4a4c",
+          "coverage": 0.0148
+        },
+        {
+          "hex": "#c8c8cb",
+          "coverage": 0.004
+        }
+      ],
+      "detail": {
+        "energy": 25.6054
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "nav-proposal",
+      "kind": "control",
+      "note": "PROPOSAL navigation cell",
+      "grid": null,
+      "box": {
+        "x": 0.833,
+        "y": 0,
+        "w": 0.167,
+        "h": 0.13
+      },
+      "px": {
+        "x": 1146,
+        "y": 0,
+        "w": 230,
+        "h": 100
+      },
+      "aspect": 2.3,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8596
+        },
+        {
+          "hex": "#090909",
+          "coverage": 0.1038
+        },
+        {
+          "hex": "#817f81",
+          "coverage": 0.0158
+        },
+        {
+          "hex": "#37363a",
+          "coverage": 0.0127
+        },
+        {
+          "hex": "#c1c1c1",
+          "coverage": 0.0081
+        }
+      ],
+      "detail": {
+        "energy": 29.6427
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "note": "ARSITEKTUR KEPUTUSAN BISNIS. large display headline",
+      "grid": "A2:E5",
+      "coverBox": {
+        "x": 0,
+        "y": 0.2,
+        "w": 0.5,
+        "h": 0.4
+      },
+      "box": {
+        "x": 0.0538,
+        "y": 0.2656,
+        "w": 0.3634,
+        "h": 0.3073
+      },
+      "px": {
+        "x": 74,
+        "y": 204,
+        "w": 500,
+        "h": 236
+      },
+      "aspect": 2.1186,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.6921
+        },
+        {
+          "hex": "#0a0a0a",
+          "coverage": 0.2697
+        },
+        {
+          "hex": "#6e6e6e",
+          "coverage": 0.0149
+        },
+        {
+          "hex": "#3e3f40",
+          "coverage": 0.0137
+        },
+        {
+          "hex": "#b7b7b7",
+          "coverage": 0.0095
+        }
+      ],
+      "detail": {
+        "energy": 65.0285
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 27,
+          "capHeightPx": 58.2,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.7531,
+          "advTall": 0.7531,
+          "advX": null,
+          "gap": 0.1288,
+          "xRatio": null,
+          "stemW": 0.1985,
+          "contrast": 1.1639,
+          "serif": 1.0086,
+          "densTall": 0.5549,
+          "densX": null,
+          "weight": 0.5549
+        },
+        "widthClass": "normal",
+        "weightClass": "medium",
+        "chosen": {
+          "family": "Host Grotesk",
+          "weight": 700,
+          "fontSizePx": 83,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "408127ec1c44"
+        }
+      }
+    },
+    {
+      "id": "hero-subtitle",
+      "kind": "text",
+      "note": "Indonesian executive consulting summary paragraph",
+      "grid": "A6:E7",
+      "coverBox": {
+        "x": 0,
+        "y": 0.6,
+        "w": 0.5,
+        "h": 0.2
+      },
+      "box": {
+        "x": 0.0523,
+        "y": 0.6003,
+        "w": 0.3837,
+        "h": 0.1484
+      },
+      "px": {
+        "x": 72,
+        "y": 461,
+        "w": 528,
+        "h": 114
+      },
+      "aspect": 4.6316,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.7845
+        },
+        {
+          "hex": "#090909",
+          "coverage": 0.1104
+        },
+        {
+          "hex": "#bcbbbd",
+          "coverage": 0.039
+        },
+        {
+          "hex": "#828182",
+          "coverage": 0.0346
+        },
+        {
+          "hex": "#3f3f40",
+          "coverage": 0.0316
+        }
+      ],
+      "detail": {
+        "energy": 107.0741
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 98,
+          "capHeightPx": 24.1,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.4975,
+          "advTall": 0.3308,
+          "advX": 0.4987,
+          "gap": 0.1039,
+          "xRatio": 0.7342,
+          "stemW": 0.1305,
+          "contrast": 0.9922,
+          "serif": 0.9028,
+          "densTall": 0.5078,
+          "densX": 0.5453,
+          "weight": 0.5078
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "hero-cta",
+      "kind": "control",
+      "note": "JADWALKAN PITCHING solid lacquer-black rectangular CTA button",
+      "grid": "A8:C9",
+      "coverBox": {
+        "x": 0,
+        "y": 0.8,
+        "w": 0.3,
+        "h": 0.2
+      },
+      "box": {
+        "x": 0.0523,
+        "y": 0.7995,
+        "w": 0.2478,
+        "h": 0.1016
+      },
+      "px": {
+        "x": 72,
+        "y": 614,
+        "w": 341,
+        "h": 78
+      },
+      "aspect": 4.3718,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.7986
+        },
+        {
+          "hex": "#f0f0f0",
+          "coverage": 0.1472
+        },
+        {
+          "hex": "#97979b",
+          "coverage": 0.0199
+        },
+        {
+          "hex": "#36353b",
+          "coverage": 0.0199
+        },
+        {
+          "hex": "#6a6a70",
+          "coverage": 0.0144
+        }
+      ],
+      "detail": {
+        "energy": 46.6819
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "cell-01-tile",
+      "kind": "chrome",
+      "note": "Solid lacquer-black active tile background for pillar 01",
+      "grid": null,
+      "box": {
+        "x": 0.515,
+        "y": 0.13,
+        "w": 0.243,
+        "h": 0.435
+      },
+      "px": {
+        "x": 709,
+        "y": 100,
+        "w": 334,
+        "h": 334
+      },
+      "aspect": 1,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9203
+        },
+        {
+          "hex": "#f5f5f6",
+          "coverage": 0.0493
+        },
+        {
+          "hex": "#4f4f4f",
+          "coverage": 0.0141
+        },
+        {
+          "hex": "#afafaf",
+          "coverage": 0.012
+        },
+        {
+          "hex": "#808080",
+          "coverage": 0.0043
+        }
+      ],
+      "detail": {
+        "energy": 34.1579
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "cell-01-text",
+      "kind": "text",
+      "note": "01 STRATEGI KORPORAT title and three deliverable bullets in white",
+      "grid": null,
+      "box": {
+        "x": 0.532,
+        "y": 0.17,
+        "w": 0.212,
+        "h": 0.34
+      },
+      "px": {
+        "x": 732,
+        "y": 131,
+        "w": 292,
+        "h": 261
+      },
+      "aspect": 1.1188,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.8823
+        },
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.0758
+        },
+        {
+          "hex": "#939395",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#cacacb",
+          "coverage": 0.0135
+        },
+        {
+          "hex": "#4c4c4c",
+          "coverage": 0.0108
+        }
+      ],
+      "detail": {
+        "energy": 45.8279
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 48,
+          "capHeightPx": 19.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5294,
+          "advTall": 0.4457,
+          "advX": 0.5533,
+          "gap": 0.103,
+          "xRatio": 0.7749,
+          "stemW": 0.1314,
+          "contrast": 0.9497,
+          "serif": 0.9181,
+          "densTall": 0.5071,
+          "densX": 0.5409,
+          "weight": 0.5071
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "cell-02-text",
+      "kind": "text",
+      "note": "02 OPERASI title and two deliverable bullets on gallery-white",
+      "grid": null,
+      "box": {
+        "x": 0.775,
+        "y": 0.17,
+        "w": 0.21,
+        "h": 0.34
+      },
+      "px": {
+        "x": 1066,
+        "y": 131,
+        "w": 289,
+        "h": 261
+      },
+      "aspect": 1.1073,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9198
+        },
+        {
+          "hex": "#0c0c0d",
+          "coverage": 0.0509
+        },
+        {
+          "hex": "#bababc",
+          "coverage": 0.0101
+        },
+        {
+          "hex": "#49494a",
+          "coverage": 0.01
+        },
+        {
+          "hex": "#818182",
+          "coverage": 0.0091
+        }
+      ],
+      "detail": {
+        "energy": 30.7507
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 37,
+          "capHeightPx": 19.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5266,
+          "advTall": 0.3366,
+          "advX": 0.5438,
+          "gap": 0.1053,
+          "xRatio": 0.7484,
+          "stemW": 0.1419,
+          "contrast": 0.9795,
+          "serif": 0.9649,
+          "densTall": 0.5925,
+          "densX": 0.5776,
+          "weight": 0.5925
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "matrix-h-divider",
+      "kind": "chrome",
+      "note": "Horizontal black divider between matrix rows",
+      "grid": null,
+      "box": {
+        "x": 0.515,
+        "y": 0.56,
+        "w": 0.485,
+        "h": 0.015
+      },
+      "px": {
+        "x": 709,
+        "y": 430,
+        "w": 667,
+        "h": 12
+      },
+      "aspect": 55.5833,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.5067
+        },
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.4933
+        }
+      ],
+      "detail": {
+        "energy": 110.7098
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "matrix-v-divider",
+      "kind": "chrome",
+      "note": "Vertical black divider between lower matrix cells",
+      "grid": null,
+      "box": {
+        "x": 0.752,
+        "y": 0.565,
+        "w": 0.014,
+        "h": 0.435
+      },
+      "px": {
+        "x": 1035,
+        "y": 434,
+        "w": 19,
+        "h": 334
+      },
+      "aspect": 0.0569,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8469
+        },
+        {
+          "hex": "#080808",
+          "coverage": 0.1454
+        },
+        {
+          "hex": "#58585b",
+          "coverage": 0.0077
+        }
+      ],
+      "detail": {
+        "energy": 4.2141
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "cell-03-text",
+      "kind": "text",
+      "note": "03 RISET PASAR title and two deliverable bullets on gallery-white",
+      "grid": null,
+      "box": {
+        "x": 0.532,
+        "y": 0.62,
+        "w": 0.212,
+        "h": 0.3
+      },
+      "px": {
+        "x": 732,
+        "y": 476,
+        "w": 292,
+        "h": 230
+      },
+      "aspect": 1.2696,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8906
+        },
+        {
+          "hex": "#0b0b0b",
+          "coverage": 0.0689
+        },
+        {
+          "hex": "#c3c3c5",
+          "coverage": 0.0205
+        },
+        {
+          "hex": "#7f7f81",
+          "coverage": 0.0105
+        },
+        {
+          "hex": "#48494a",
+          "coverage": 0.0095
+        }
+      ],
+      "detail": {
+        "energy": 39.237
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 35,
+          "capHeightPx": 19.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5614,
+          "advTall": 0.5614,
+          "advX": 0.568,
+          "gap": 0.1045,
+          "xRatio": 0.7315,
+          "stemW": 0.1445,
+          "contrast": 1.036,
+          "serif": 0.9551,
+          "densTall": 0.5053,
+          "densX": 0.5835,
+          "weight": 0.5053
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "cell-04-text",
+      "kind": "text",
+      "note": "04 TATA KELOLA title and two deliverable bullets on gallery-white",
+      "grid": null,
+      "box": {
+        "x": 0.775,
+        "y": 0.62,
+        "w": 0.21,
+        "h": 0.3
+      },
+      "px": {
+        "x": 1066,
+        "y": 476,
+        "w": 289,
+        "h": 230
+      },
+      "aspect": 1.2565,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9156
+        },
+        {
+          "hex": "#0a0a0a",
+          "coverage": 0.0567
+        },
+        {
+          "hex": "#b1b1b2",
+          "coverage": 0.0135
+        },
+        {
+          "hex": "#4a4a4c",
+          "coverage": 0.0086
+        },
+        {
+          "hex": "#797979",
+          "coverage": 0.0055
+        }
+      ],
+      "detail": {
+        "energy": 31.9584
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 10,
+          "capHeightPx": 27.9,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.6999,
+          "advTall": 0.6999,
+          "advX": null,
+          "gap": 0.1436,
+          "xRatio": null,
+          "stemW": 0.1731,
+          "contrast": 1.2009,
+          "serif": null,
+          "densTall": 0.4428,
+          "densX": null,
+          "weight": 0.4428
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    }
+  ]
+}

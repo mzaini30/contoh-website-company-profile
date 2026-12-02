@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>PRAKARSA ADVISORY | Profil Perusahaan Konsultansi Strategis B2B</title>
+  <meta name="description" content="Profil perusahaan konsultansi strategis B2B untuk kebutuhan pitching korporat: ruang lingkup layanan, metodologi eksekusi, dan pengajuan proposal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#layanan">Lewati ke ruang lingkup layanan</a>
+
+  <header class="site-header" id="top">
+    <div class="header-brand">
+      <div class="brand-emblem-cell" aria-hidden="true">
+        <svg class="brand-emblem" viewBox="0 0 36 36" width="36" height="36" fill="none">
+          <rect x="2" y="2" width="32" height="32" fill="#020202"/>
+          <rect x="8" y="8" width="9" height="9" fill="#FFFFFF"/>
+          <rect x="21" y="8" width="7" height="7" fill="#FFFFFF"/>
+          <rect x="8" y="21" width="7" height="7" fill="#FFFFFF"/>
+          <rect x="19" y="19" width="9" height="9" fill="#020202" stroke="#FFFFFF" stroke-width="2"/>
+        </svg>
+      </div>
+      <a href="#top" class="brand-wordmark">PRAKARSA ADVISORY</a>
+    </div>
+
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav">
+      <span class="menu-square-icon" aria-hidden="true"></span>
+      <span>MENU</span>
+    </button>
+
+    <nav class="header-nav" id="primary-nav" aria-label="Navigasi utama">
+      <a href="#layanan" class="nav-cell">LAYANAN</a>
+      <a href="#metode" class="nav-cell">METODE</a>
+      <a href="#proposal" class="nav-cell">PROPOSAL</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Showroom (Comp-faithful split) -->
+    <section class="hero-showroom" aria-labelledby="hero-title">
+      <div class="hero-thesis-col">
+        <h1 id="hero-title" class="hero-headline">
+          ARSITEKTUR<br>KEPUTUSAN<br>BISNIS.
+        </h1>
+        <p class="hero-subtitle">
+          Firma konsultansi strategis B2B untuk transformasi portofolio, efisiensi operasional, dan ekspansi pasar terukur.
+        </p>
+        <div class="hero-cta-wrap">
+          <a href="#proposal" class="btn-lacquer">JADWALKAN PITCHING</a>
+        </div>
+      </div>
+
+      <div class="hero-matrix-col" role="region" aria-label="Pilar Layanan Konsultansi">
+        <button type="button" class="matrix-tile is-active" data-pillar="01" aria-pressed="true">
+          <span class="tile-num">01</span>
+          <span class="tile-title">STRATEGI<br>KORPORAT</span>
+          <ul class="tile-list">
+            <li>Restrukturisasi Portofolio</li>
+            <li>Peta Jalan M&amp;A</li>
+            <li>Alokasi Modal</li>
+          </ul>
+        </button>
+
+        <button type="button" class="matrix-tile" data-pillar="02" aria-pressed="false">
+          <span class="tile-num">02</span>
+          <span class="tile-title">OPERASI</span>
+          <ul class="tile-list">
+            <li>Optimasi Rantai Pasok</li>
+            <li>Efisiensi Biaya Unit</li>
+          </ul>
+        </button>
+
+        <button type="button" class="matrix-tile" data-pillar="03" aria-pressed="false">
+          <span class="tile-num">03</span>
+          <span class="tile-title">RISET PASAR</span>
+          <ul class="tile-list">
+            <li>Validasi Segmen B2B</li>
+            <li>Pemetaan Kompetitor</li>
+          </ul>
+        </button>
+
+        <button type="button" class="matrix-tile" data-pillar="04" aria-pressed="false">
+          <span class="tile-num">04</span>
+          <span class="tile-title">TATA KELOLA</span>
+          <ul class="tile-list">
+            <li>Manajemen Risiko</li>
+            <li>Audit Kinerja</li>
+          </ul>
+        </button>
+      </div>
+    </section>
+
+    <!-- Section 2: Ruang Lingkup & Deliverable Interaktif -->
+    <section id="layanan" class="showroom-section section-bench" aria-labelledby="layanan-heading">
+      <div class="section-header-bar">
+        <div class="section-heading-cell">
+          <h2 id="layanan-heading" class="section-title">Papan Ruang Lingkup &amp; Deliverable</h2>
+          <p class="section-lead">
+            Pilih pilar di atas atau gunakan sakelar di bawah untuk memeriksa keluaran dokumen, durasi sprint, dan kesiapan mandat selama sesi pitching.
+          </p>
+        </div>
+        <div class="section-controls-cell" role="group" aria-label="Mode tampilan detail layanan">
+          <span class="control-label">Kedalaman Tampilan:</span>
+          <div class="segmented-cells">
+            <button type="button" class="cell-toggle is-active" data-depth="ringkas" aria-pressed="true">Ringkasan Eksekutif</button>
+            <button type="button" class="cell-toggle" data-depth="detail" aria-pressed="false">Rincian Teknis</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bench-tabs" role="tablist" aria-label="Pilih pilar konsultansi">
+        <button type="button" role="tab" class="bench-tab is-active" data-pillar="01" aria-selected="true" id="tab-01" aria-controls="bench-panel">
+          <span class="tab-code">01</span>
+          <span class="tab-name">Strategi Korporat</span>
+        </button>
+        <button type="button" role="tab" class="bench-tab" data-pillar="02" aria-selected="false" id="tab-02" aria-controls="bench-panel">
+          <span class="tab-code">02</span>
+          <span class="tab-name">Operasi</span>
+        </button>
+        <button type="button" role="tab" class="bench-tab" data-pillar="03" aria-selected="false" id="tab-03" aria-controls="bench-panel">
+          <span class="tab-code">03</span>
+          <span class="tab-name">Riset Pasar</span>
+        </button>
+        <button type="button" role="tab" class="bench-tab" data-pillar="04" aria-selected="false" id="tab-04" aria-controls="bench-panel">
+          <span class="tab-code">04</span>
+          <span class="tab-name">Tata Kelola</span>
+        </button>
+      </div>
+
+      <div class="bench-body" id="bench-panel" role="tabpanel" aria-labelledby="tab-01" aria-live="polite">
+        <div class="bench-summary-col">
+          <div class="bench-header-row">
+            <h3 class="bench-pillar-title" id="bench-title">Strategi Korporat</h3>
+            <span class="placeholder-tag" id="bench-draft-tag">CONTOH LINGKUP PITCH</span>
+          </div>
+          <p class="bench-pillar-desc" id="bench-desc">
+            Penyelarasan portofolio unit usaha, skenario alokasi belanja modal, serta uji kelayakan akuisisi dan divestasi untuk keputusan dewan direksi.
+          </p>
+
+          <div class="bench-mandate-block">
+            <h4 class="sub-rule-heading">Kapan Mandat Ini Dibutuhkan</h4>
+            <p id="bench-mandate">
+              Saat perusahaan menghadapi ekspansi lintas lini, konsolidasi grup usaha, atau evaluasi ulang prioritas investasi tahunan.
+            </p>
+          </div>
+
+          <div class="bench-action-row">
+            <button type="button" class="btn-outline-lacquer is-selected" id="toggle-scope-btn" aria-pressed="true">
+              Terpilih untuk Proposal
+            </button>
+            <a href="#proposal" class="text-action-link">Lanjut ke Ringkasan Proposal</a>
+          </div>
+        </div>
+
+        <div class="bench-spec-col">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Komponen Kerja</th>
+                <th scope="col">Spesifikasi &amp; Keluaran</th>
+                <th scope="col">Estimasi Tahap</th>
+              </tr>
+            </thead>
+            <tbody id="bench-table-body">
+              <!-- Populated dynamically by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Metodologi Eksekusi (Input -> Process -> Locked Output) -->
+    <section id="metode" class="showroom-section section-method" aria-labelledby="metode-heading">
+      <div class="section-header-bar">
+        <div class="section-heading-cell">
+          <h2 id="metode-heading" class="section-title">Metodologi Eksekusi Empat Fase</h2>
+          <p class="section-lead">
+            Setiap fase ditutup oleh satu keluaran dokumen yang dapat diaudit sebelum tim melangkah ke tahap berikutnya.
+          </p>
+        </div>
+        <div class="section-controls-cell">
+          <button type="button" class="btn-outline-lacquer" id="print-dossier-btn">
+            Cetak / Simpan PDF Dossier
+          </button>
+        </div>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-phase">
+          <div class="phase-top">
+            <span class="phase-index">FASE I</span>
+            <span class="phase-duration">[Durasi riil proyek]</span>
+          </div>
+          <h3 class="phase-name">Diagnosa Mandat &amp; Data Awal</h3>
+          <dl class="phase-io">
+            <dt>Masukan Klien</dt>
+            <dd>Laporan operasional internal, struktur biaya unit, dan sasaran komersial direksi.</dd>
+            <dt>Keluaran Terkunci</dt>
+            <dd>Dokumen Baseline Kinerja dan daftar kesenjangan prioritas yang disetujui bersama.</dd>
+          </dl>
+        </article>
+
+        <article class="method-phase">
+          <div class="phase-top">
+            <span class="phase-index">FASE II</span>
+            <span class="phase-duration">[Durasi riil proyek]</span>
+          </div>
+          <h3 class="phase-name">Perancangan Arsitektur Solusi</h3>
+          <dl class="phase-io">
+            <dt>Masukan Klien</dt>
+            <dd>Sesi lokakarya lintas kepala divisi dan batasan kapasitas anggaran tahun berjalan.</dd>
+            <dt>Keluaran Terkunci</dt>
+            <dd>Opsi skenario strategis beserta matriks dampak risiko dan prasyarat sumber daya.</dd>
+          </dl>
+        </article>
+
+        <article class="method-phase">
+          <div class="phase-top">
+            <span class="phase-index">FASE III</span>
+            <span class="phase-duration">[Durasi riil proyek]</span>
+          </div>
+          <h3 class="phase-name">Uji Validasi &amp; Kesiapan Tim</h3>
+          <dl class="phase-io">
+            <dt>Masukan Klien</dt>
+            <dd>Umpan balik komite pengarah dan uji coba alur kerja pada satu unit percontohan.</dd>
+            <dt>Keluaran Terkunci</dt>
+            <dd>Protokol operasi revisi, indikator kendali bulanan, dan rencana mitigasi hambatan.</dd>
+          </dl>
+        </article>
+
+        <article class="method-phase">
+          <div class="phase-top">
+            <span class="phase-index">FASE IV</span>
+            <span class="phase-duration">[Durasi riil proyek]</span>
+          </div>
+          <h3 class="phase-name">Serah Terima &amp; Tata Kelola</h3>
+          <dl class="phase-io">
+            <dt>Masukan Klien</dt>
+            <dd>Penetapan penanggung jawab internal untuk tiap jalur kerja 90 hari pertama.</dd>
+            <dt>Keluaran Terkunci</dt>
+            <dd>Paket dokumentasi final direksi, jadwal tinjauan berkala, dan serah terima penuh.</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Kerangka Studi Kasus Siap-Isi & Pertanyaan Evaluasi Klien -->
+    <section id="kerangka" class="showroom-section section-dossier" aria-labelledby="kerangka-heading">
+      <div class="dossier-split">
+        <div class="dossier-cases-col">
+          <div class="dossier-col-header">
+            <h2 id="kerangka-heading" class="section-title">Kerangka Studi Kasus Siap-Isi</h2>
+            <p class="section-lead">
+              Seluruh slot di bawah sengaja dibiarkan tanpa angka atau nama klien fiktif. Isi dengan proyek terverifikasi perusahaan Anda sebelum sesi pitching.
+            </p>
+            <button type="button" class="checklist-toggle-btn" id="prep-toggle" aria-expanded="false" aria-controls="prep-panel">
+              Daftar Data Persiapan Pitching
+            </button>
+            <div class="prep-panel" id="prep-panel" hidden>
+              <ul>
+                <li><strong>Identitas Perusahaan:</strong> Ganti wordmark <code>PRAKARSA ADVISORY</code> dan logo geometris 2x2 dengan merek resmi Anda.</li>
+                <li><strong>Studi Kasus Terverifikasi:</strong> Siapkan minimal 2 proyek nyata (sektor klien, tantangan, artefak yang diserahkan, dan angka hasil yang boleh dipublikasikan).</li>
+                <li><strong>Kontak &amp; Legalitas:</strong> Isi alamat email bisnis resmi, alamat kantor, serta kebijakan kerahasiaan (NDA) perusahaan Anda.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-templates">
+            <article class="case-frame">
+              <div class="case-frame-meta">
+                <span class="placeholder-tag">[TEMPLATE KASUS 01: ISI PROYEK RIIL]</span>
+                <span>SEKTOR: [SEKTOR KLIEN, MIS. MANUFAKTUR / LOGISTIK]</span>
+              </div>
+              <h3 class="case-frame-title">[Judul Proyek Terverifikasi, mis. Konsolidasi Jalur Distribusi Regional]</h3>
+              <dl class="case-frame-grid">
+                <div>
+                  <dt>Situasi Awal</dt>
+                  <dd>[Tuliskan hambatan bisnis nyata yang dihadapi klien saat mandat dimulai.]</dd>
+                </div>
+                <div>
+                  <dt>Artefak Diterapkan</dt>
+                  <dd>[Sebutkan dokumen atau sistem tata kelola yang dibangun dan disetujui direksi.]</dd>
+                </div>
+                <div>
+                  <dt>Hasil Terverifikasi</dt>
+                  <dd>[DATA RIIL KLIEN: isi hanya angka yang memiliki sumber laporan resmi.]</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="case-frame">
+              <div class="case-frame-meta">
+                <span class="placeholder-tag">[TEMPLATE KASUS 02: ISI PROYEK RIIL]</span>
+                <span>SEKTOR: [SEKTOR KLIEN, MIS. JASA KEUANGAN / RITEL B2B]</span>
+              </div>
+              <h3 class="case-frame-title">[Judul Proyek Terverifikasi, mis. Validasi Ekspansi Segmen Korporat]</h3>
+              <dl class="case-frame-grid">
+                <div>
+                  <dt>Situasi Awal</dt>
+                  <dd>[Tuliskan konteks pasar atau keputusan investasi yang perlu divalidasi.]</dd>
+                </div>
+                <div>
+                  <dt>Artefak Diterapkan</dt>
+                  <dd>[Sebutkan riset lapangan, model finansial, atau peta jalan implementasi.]</dd>
+                </div>
+                <div>
+                  <dt>Hasil Terverifikasi</dt>
+                  <dd>[DATA RIIL KLIEN: isi hanya angka yang dapat dipertanggungjawabkan saat tanya jawab.]</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+
+        <div class="dossier-faq-col">
+          <h2 class="section-title">Pertanyaan Evaluasi Klien</h2>
+          <p class="section-lead">
+            Jawaban ringkas untuk pertanyaan pengadaan dan direksi sebelum penunjukan konsultan.
+          </p>
+
+          <div class="faq-accordion" id="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-a-1" id="faq-q-1">
+                <span>Bagaimana kerahasiaan data perusahaan dijaga selama evaluasi?</span>
+                <span class="faq-indicator" aria-hidden="true">−</span>
+              </button>
+              <div class="faq-content" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+                <p>Perjanjian kerahasiaan (NDA) timbal balik ditandatangani sebelum pertukaran data operasional atau keuangan. Seluruh berkas proyek disimpan di ruang kerja terisolasi dan dikembalikan atau dimusnahkan sesuai klausul akhir mandat.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+                <span>Apakah lingkup kerja dapat dipecah per fase tanpa kontrak penuh?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-content" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden>
+                <p>Ya. Fase Diagnosa Mandat dapat dijalankan sebagai penugasan terpisah terlebih dahulu. Direksi mengevaluasi kualitas temuan sebelum memutuskan kelanjutan ke fase perancangan dan implementasi.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+                <span>Siapa pemilik hak penuh atas dokumen dan model yang dihasilkan?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-content" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden>
+                <p>Seluruh dokumen strategi, lembar kerja finansial, dan kerangka tata kelola yang disusun khusus untuk penugasan menjadi milik penuh perusahaan klien setelah serah terima.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+                <span>Bagaimana tim konsultan berkoordinasi dengan manajer internal kami?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-content" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden>
+                <p>Setiap jalur kerja memasangkan konsultan utama dengan penanggung jawab internal klien melalui rapat tinjauan mingguan terstruktur agar pengetahuan eksekusi tetap tinggal di organisasi Anda.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Ajukan Proposal & Simulasi Brief Pitching -->
+    <section id="proposal" class="showroom-section section-proposal" aria-labelledby="proposal-heading">
+      <div class="proposal-split">
+        <div class="proposal-summary-col">
+          <h2 id="proposal-heading" class="section-title">Ringkasan Ruang Lingkup Pitch</h2>
+          <p class="section-lead">
+            Pilar yang Anda tandai pada Papan Ruang Lingkup otomatis tercatat di bawah ini untuk disertakan dalam permintaan proposal.
+          </p>
+
+          <div class="selected-scope-box" id="selected-scope-box" aria-live="polite">
+            <!-- Populated dynamically by app.js: handles populated AND empty state -->
+          </div>
+
+          <div class="firm-coords">
+            <h3 class="sub-rule-heading">Koordinat Kontak (Placeholder Siap-Isi)</h3>
+            <dl class="coords-list">
+              <div>
+                <dt>Entitas</dt>
+                <dd>[NAMA PERUSAHAAN ANDA]</dd>
+              </div>
+              <div>
+                <dt>Email Bisnis</dt>
+                <dd>[PROPOSAL@PERUSAHAAN-ANDA.CO.ID]</dd>
+              </div>
+              <div>
+                <dt>Lokasi Kantor</dt>
+                <dd>[ALAMAT KANTOR, KOTA]</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="proposal-form-col">
+          <h2 class="section-title">Ajukan Sesi Pitching atau Proposal</h2>
+          <p class="section-lead">
+            Isi mandat ringkas Anda. Formulir ini berjalan lokal untuk pratinjau pitching dan menghasilkan ringkasan brief yang siap disalin.
+          </p>
+
+          <!-- Form States: Default / Validation Error / Loading / Error / Success -->
+          <form id="proposal-form" class="pitch-form" novalidate>
+            <div class="form-grid-two">
+              <div class="field-group">
+                <label for="client-name">Nama Pengambil Keputusan <span aria-hidden="true">*</span></label>
+                <input type="text" id="client-name" name="clientName" placeholder="Nama lengkap Anda" required autocomplete="name">
+                <span class="field-error" id="err-name" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="client-email">Email Perusahaan <span aria-hidden="true">*</span></label>
+                <input type="email" id="client-email" name="clientEmail" placeholder="email@perusahaan.co.id" required autocomplete="email">
+                <span class="field-error" id="err-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-two">
+              <div class="field-group">
+                <label for="client-company">Nama Perusahaan / Institusi <span aria-hidden="true">*</span></label>
+                <input type="text" id="client-company" name="clientCompany" placeholder="Nama organisasi atau grup usaha" required autocomplete="organization">
+                <span class="field-error" id="err-company" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="client-timeline">Target Waktu Rapat Direksi</label>
+                <select id="client-timeline" name="clientTimeline">
+                  <option value="Kuartal berjalan">Kuartal berjalan</option>
+                  <option value="1 hingga 3 bulan ke depan">1 hingga 3 bulan ke depan</option>
+                  <option value="Perencanaan tahun buku berikutnya">Perencanaan tahun buku berikutnya</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="client-mandate">Mandat Bisnis &amp; Pertanyaan Kritis <span aria-hidden="true">*</span></label>
+              <textarea id="client-mandate" name="clientMandate" rows="4" placeholder="Tuliskan fokus tantangan bisnis, target unit kerja, atau dokumen yang ingin dibahas saat pitching..." required></textarea>
+              <span class="field-error" id="err-mandate" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-lacquer" id="submit-proposal-btn">
+                SUSUN BRIEF PROPOSAL
+              </button>
+            </div>
+          </form>
+
+          <div class="form-state-banner is-loading" id="form-loading" hidden aria-live="polite">
+            <span class="state-square" aria-hidden="true"></span>
+            <div>
+              <strong>Menyusun Ringkasan Brief Pitching</strong>
+              <p>Memverifikasi kelengkapan mandat dan ruang lingkup terpilih...</p>
+            </div>
+          </div>
+
+          <div class="form-state-banner is-error" id="form-error" hidden role="alert">
+            <span class="state-square state-square-error" aria-hidden="true">!</span>
+            <div>
+              <strong>Pengiriman Terputus (Mode Simulasi Error)</strong>
+              <p>Data formulir Anda tidak hilang. Periksa koneksi atau gunakan tombol di bawah untuk mengulang penyusunan brief.</p>
+              <button type="button" class="btn-outline-lacquer btn-sm" id="retry-submit-btn">Coba Susun Ulang</button>
+            </div>
+          </div>
+
+          <div class="form-state-banner is-success" id="form-success" hidden aria-live="polite">
+            <div class="success-header">
+              <strong>Ringkasan Brief Pitching Siap Digunakan</strong>
+              <span class="placeholder-tag">SIAP KIRIM / SALIN</span>
+            </div>
+            <pre class="brief-preview" id="brief-preview-text"></pre>
+            <div class="success-actions">
+              <button type="button" class="btn-lacquer btn-sm" id="copy-brief-btn">Salin Ringkasan Brief</button>
+              <button type="button" class="btn-outline-lacquer btn-sm" id="reset-form-btn">Buat Pengajuan Baru</button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand-block">
+      <div class="footer-title-row">
+        <span class="footer-square" aria-hidden="true"></span>
+        <strong>PRAKARSA ADVISORY</strong>
+      </div>
+      <p>Draf profil perusahaan B2B siap-isi untuk presentasi pitching dan pengiriman tindak lanjut klien.</p>
+    </div>
+    <nav class="footer-links" aria-label="Tautan bagian halaman">
+      <a href="#top">Atas</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#metode">Metodologi</a>
+      <a href="#kerangka">Studi Kasus</a>
+      <a href="#proposal">Proposal</a>
+    </nav>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

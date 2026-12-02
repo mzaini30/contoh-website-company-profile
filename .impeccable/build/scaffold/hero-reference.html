@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scaffold reference: comp-1.png</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@700&display=swap">
+  <link rel="stylesheet" href="layout.css">
+  <style>html,body{margin:0}body{background:#f7f7f7}.region{box-sizing:border-box}.region.text p{white-space:pre-wrap}</style>
+</head>
+<body>
+<!-- Reference only. Every region sits at its measured box inside a comp-aspect frame. Take the boxes (layout.css), keep your own semantic structure. -->
+<main class="comp-frame" style="max-width:1376px">
+  <div class="r-brand-emblem region chrome" data-region="brand-emblem"><!-- 2x2 square-punched geometric emblem in top-left header cell --></div>
+  <div class="r-brand-wordmark region text" data-region="brand-wordmark"><!-- PRAKARSA ADVISORY uppercase wordmark in header --><p style="font-size:var(--r-brand-wordmark-font);line-height:1.05;margin:0">brand-wordmark</p></div>
+  <div class="r-header-divider region chrome" data-region="header-divider"><!-- Full-width horizontal black architectural rule below header --></div>
+  <div class="r-nav-layanan region control" data-region="nav-layanan"><!-- LAYANAN navigation cell: rebuild the control's chrome from the crop (comp-spec.mjs --crop nav-layanan); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-nav-metode region control" data-region="nav-metode"><!-- METODE navigation cell: rebuild the control's chrome from the crop (comp-spec.mjs --crop nav-metode); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-nav-proposal region control" data-region="nav-proposal"><!-- PROPOSAL navigation cell: rebuild the control's chrome from the crop (comp-spec.mjs --crop nav-proposal); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-hero-headline region text" data-region="hero-headline"><!-- ARSITEKTUR KEPUTUSAN BISNIS. large display headline --><p style="font-size:var(--r-hero-headline-font);font-family:var(--r-hero-headline-family),sans-serif;font-weight:var(--r-hero-headline-weight);line-height:1.05;margin:0">hero-headline</p></div>
+  <div class="r-hero-subtitle region text" data-region="hero-subtitle"><!-- Indonesian executive consulting summary paragraph --><p style="font-size:var(--r-hero-subtitle-font);line-height:1.05;margin:0">hero-subtitle</p></div>
+  <div class="r-hero-cta region control" data-region="hero-cta"><!-- JADWALKAN PITCHING solid lacquer-black rectangular CTA button: rebuild the control's chrome from the crop (comp-spec.mjs --crop hero-cta); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-cell-01-tile region chrome" data-region="cell-01-tile"><!-- Solid lacquer-black active tile background for pillar 01 --></div>
+  <div class="r-cell-01-text region text" data-region="cell-01-text"><!-- 01 STRATEGI KORPORAT title and three deliverable bullets in white --><p style="font-size:var(--r-cell-01-text-font);line-height:1.05;margin:0">cell-01-text</p></div>
+  <div class="r-cell-02-text region text" data-region="cell-02-text"><!-- 02 OPERASI title and two deliverable bullets on gallery-white --><p style="font-size:var(--r-cell-02-text-font);line-height:1.05;margin:0">cell-02-text</p></div>
+  <div class="r-matrix-h-divider region chrome" data-region="matrix-h-divider"><!-- Horizontal black divider between matrix rows --></div>
+  <div class="r-matrix-v-divider region chrome" data-region="matrix-v-divider"><!-- Vertical black divider between lower matrix cells --></div>
+  <div class="r-cell-03-text region text" data-region="cell-03-text"><!-- 03 RISET PASAR title and two deliverable bullets on gallery-white --><p style="font-size:var(--r-cell-03-text-font);line-height:1.05;margin:0">cell-03-text</p></div>
+  <div class="r-cell-04-text region text" data-region="cell-04-text"><!-- 04 TATA KELOLA title and two deliverable bullets on gallery-white --><p style="font-size:var(--r-cell-04-text-font);line-height:1.05;margin:0">cell-04-text</p></div>
+</main>
+</body>
+</html>

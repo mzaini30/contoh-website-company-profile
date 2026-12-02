@@ -1,0 +1,234 @@
+{
+  "title": "Pilih Arah Visual Company Profile",
+  "question": "Arah visual yang terpilih dari undian adalah Boardroom Strategy Folio. Anda dapat memilihnya, mengambil kandidat alternatif, atau mengundi ulang.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Boardroom Strategy Folio",
+      "kicker": "THE ROLL",
+      "lineage": "Folio briefing ruang rapat eksekutif & dokumen spesifikasi arsitektural",
+      "thesis": "Folio presentasi terang siang hari yang layar pembukanya langsung berfungsi sebagai konfigurator ruang lingkup kerja.",
+      "palette": [
+        "#F7F5F0",
+        "#171714",
+        "#124E3B",
+        "#D9D4C8"
+      ],
+      "materials": [
+        "kertas katun alabaster",
+        "garis batas arsitektural tipis",
+        "tab indeks taktil"
+      ],
+      "viewport": "Layar split ruang rapat: tesis agensi dan CTA proposal di kiri, matriks interaktif layanan & deliverable di kanan.",
+      "risk": "Terasa terlalu kaku seperti memo jika kontras skala tipografi dan ruang kosong tidak cukup berani.",
+      "raised": [
+        {
+          "from": "paper-folds-pleats-deployable-miura-orbit-sheet",
+          "raise": "Ringkasan kapabilitas ringkas mekar mulus menjadi rincian deliverable lengkap tanpa meninggalkan halaman utama."
+        },
+        {
+          "from": "games-toys-physics-play-brick-build-instructions",
+          "raise": "Tahapan kerja bernomor menyertakan callout input-output yang jelas untuk setiap fase sprint."
+        },
+        {
+          "from": "signals-instruments-vu-meter-bridge",
+          "raise": "Semua jalur layanan tampil berdampingan agar eksekutif bisa membandingkannya dalam satu sapuan pandang."
+        },
+        {
+          "from": "typography-calligraphy-writing-illuminated-initial-vine",
+          "raise": "Setiap bagian dibuka oleh ambang tipografi utama yang tegas disertai catatan pinggir yang fungsional."
+        }
+      ],
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "model-pick",
+      "label": "Dossier Laporan Tahunan Swiss",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Laporan tahunan institusional Swiss & monograf manajemen korporat",
+      "thesis": "Ritme publikasi editorial yang memperlakukan metodologi konsultan seperti laporan tahunan teraudit.",
+      "palette": [
+        "#FAF9F5",
+        "#14181F",
+        "#B9381F",
+        "#E4E1D8"
+      ],
+      "materials": [
+        "kertas matte tebal",
+        "garis registrasi Swiss",
+        "serif editorial & grotesque"
+      ],
+      "viewport": "Kepala masthead penuh di atas dua kolom asimetris: tesis utama dan indeks metodologi terstruktur.",
+      "risk": "Pendekatan editorial konsultansi kelas atas yang cukup akrab dan sering dipilih di kategori B2B.",
+      "comp": ".impeccable/mocks/decision/model-pick.png"
+    },
+    {
+      "id": "challenger-variable-font",
+      "label": "Interactive Type Specimen",
+      "verdict": "competitive",
+      "lineage": "Spesimen tipografi variabel interaktif dengan pembacaan koordinat langsung",
+      "thesis": "Kontras skala tipografi raksasa dan pengatur kedalaman langsung mengubah ringkasan layanan menjadi spesifikasi teknis.",
+      "palette": [
+        "#F9F9F7",
+        "#111111",
+        "#0F52BA",
+        "#E5E5E0"
+      ],
+      "materials": [
+        "kertas spesimen cerah",
+        "tinta hitam tajam",
+        "kontrol penggeser koordinat"
+      ],
+      "viewport": "Judul monumental di atas penggeser kedalaman lingkup yang mengubah tampilan dari Ringkasan Eksekutif ke Spesifikasi Teknis.",
+      "case": "Menahan kejelasan produk lewat kontrol kedalaman langsung, namun terasa lebih dekat ke studio desain daripada konsultan bisnis umum.",
+      "risk": "Berisiko terbaca seperti studio desain atau foundry huruf jika bahasa bisnisnya tidak dominan.",
+      "comp": ".impeccable/mocks/decision/challenger-variable-font.png",
+      "hero": "https://impeccable.style/worlds/cards/variable-font-specimen-hero.webp"
+    },
+    {
+      "id": "challenger-hoffmann",
+      "label": "Wiener Werkstätte Grid Showroom",
+      "verdict": "competitive",
+      "lineage": "Ruang pamer kerajinan logam & kisi kisi persegi ortogonal Wiener Werkstätte",
+      "thesis": "Kisi persegi hitam-putih yang presisi membingkai setiap pilar konsultansi layaknya ruang pamer arsitektur.",
+      "palette": [
+        "#FFFFFF",
+        "#121212",
+        "#8C8C88",
+        "#E6E4DF"
+      ],
+      "materials": [
+        "dasar putih galeri",
+        "garis kisi hitam lak",
+        "sel aktif terisi hitam solid"
+      ],
+      "viewport": "Etalase asimetris bergaris persegi; mengklik sel kisi mengisinya hitam solid dan menampilkan rincian deliverable.",
+      "case": "Memegang wibawa eksekutif dan presisi tingkat tinggi, namun terasa agak dingin untuk pembacaan narasi panjang.",
+      "risk": "Kisi monokrom yang ketat dapat terasa kaku bila teks penjelasan tidak dijaga sangat ringkas.",
+      "comp": ".impeccable/mocks/decision/challenger-hoffmann.png",
+      "hero": "https://impeccable.style/worlds/cards/design-canon-hoffmann-gridsmith-showroom-hero.webp"
+    },
+    {
+      "id": "paper-folds-pleats-deployable-miura-orbit-sheet",
+      "label": "Deployable Miura Orbit Sheet",
+      "verdict": "declined",
+      "lineage": "Lembar lipat Miura antariksa yang mekar dari paket ringkas",
+      "thesis": "Seluruh profil dibuka dari satu paket terlipat menjadi lembar kisi jajaran genjang.",
+      "palette": [
+        "#F8F8F6",
+        "#D4AF37",
+        "#4B5563",
+        "#111827"
+      ],
+      "materials": [
+        "lembar matte putih",
+        "aksen foil emas",
+        "garis lipatan diagonal"
+      ],
+      "viewport": "Paket ringkas yang terbuka bertahap menjadi lembar spesifikasi besar.",
+      "case": "Lipatan diagonal jajaran genjang menyulitkan pemindaian cepat oleh direksi saat sesi pitching.",
+      "kept": "Ringkasan kapabilitas ringkas mekar mulus menjadi rincian lengkap tanpa keluar dari halaman.",
+      "risk": "Geometri diagonal menghambat pembacaan tabel dan dokumen bisnis.",
+      "hero": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-miura-orbit-sheet-hero.webp"
+    },
+    {
+      "id": "games-toys-physics-play-brick-build-instructions",
+      "label": "Brick Build Instructions",
+      "verdict": "declined",
+      "lineage": "Buku petunjuk perakitan balok dengan langkah bernomor dan panah perakitan",
+      "thesis": "Metodologi proyek disajikan sebagai panduan perakitan langkah demi langkah dengan kotak callout 1:1.",
+      "palette": [
+        "#E0F2FE",
+        "#111827",
+        "#DC2626",
+        "#FACC15"
+      ],
+      "materials": [
+        "halaman biru langit",
+        "garis tinta hitam",
+        "penanda komponen baru merah"
+      ],
+      "viewport": "Langkah perakitan bernomor raksasa dengan diagram komponen yang masuk di tiap fase.",
+      "case": "Estetika mainan balok menurunkan wibawa formal yang dibutuhkan saat pitching B2B korporat.",
+      "kept": "Callout visual input-output bernomor di tiap tahapan proyek.",
+      "risk": "Terlalu bermain-main untuk audiens eksekutif korporat dan investor.",
+      "hero": "https://impeccable.style/worlds/cards/games-toys-physics-play-brick-build-instructions-hero.webp"
+    },
+    {
+      "id": "signals-instruments-vu-meter-bridge",
+      "label": "VU Meter Bridge",
+      "verdict": "declined",
+      "lineage": "Jembatan meteran jarum balistik di konsol rekaman studio",
+      "thesis": "Seluruh kapabilitas tim disejajarkan seperti deretan meteran instrumen yang dibaca dalam satu sapuan.",
+      "palette": [
+        "#FAF6EE",
+        "#18181B",
+        "#B91C1C",
+        "#78350F"
+      ],
+      "materials": [
+        "muka meteran gading hangat",
+        "skala hitam di balik kaca",
+        "bingkai kayu kenari dan baja"
+      ],
+      "viewport": "Deretan panel instrumen sejajar dari kiri ke kanan di seluruh lebar layar.",
+      "case": "Metafora meteran sinyal audio terlalu jauh dari konteks layanan konsultansi bisnis.",
+      "kept": "Susunan jalur layanan sejajar bahu-membahu agar terbaca dalam satu sapuan.",
+      "risk": "Mengaburkan fungsi layanan konsultan dengan perangkat keras audio.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-vu-meter-bridge-hero.webp"
+    },
+    {
+      "id": "typography-calligraphy-writing-illuminated-initial-vine",
+      "label": "Illuminated Initial Vine",
+      "verdict": "declined",
+      "lineage": "Inisial manuskrip berornamen daun emas dan rambatan garis biru lapis",
+      "thesis": "Setiap bab profil dibuka oleh satu inisial huruf raksasa dengan catatan pinggir ilustrasi naratif.",
+      "palette": [
+        "#F7F1E3",
+        "#B8860B",
+        "#1D4ED8",
+        "#B91C1C"
+      ],
+      "materials": [
+        "kertas perkamen krem",
+        "lapisan emas",
+        "tinta biru lapis & merah minium"
+      ],
+      "viewport": "Satu huruf inisial raksasa di kiri mengantarkan paragraf pembuka dan catatan pinggir.",
+      "case": "Ornamen manuskrip abad pertengahan tidak sejalan dengan ekspektasi modernisasi bisnis B2B.",
+      "kept": "Ambang huruf pembuka yang tegas dan catatan pinggir terstruktur di sisi teks.",
+      "risk": "Terbaca historis dan ornamental, bukan agensi strategis kontemporer.",
+      "hero": "https://impeccable.style/worlds/cards/typography-calligraphy-writing-illuminated-initial-vine-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "comp",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "label": "Standar Agensi Korporat",
+    "thesis": "Situs konsultan korporat mode terang standar dengan hero terpusat, kartu layanan, dan formulir kontak.",
+    "palette": [
+      "#FFFFFF",
+      "#0F172A",
+      "#2563EB",
+      "#F1F5F9"
+    ],
+    "materials": [
+      "kanvas putih bersih",
+      "kartu berbingkai tipis",
+      "sans-serif modern"
+    ],
+    "viewport": "Judul utama di tengah layar, dua tombol CTA, dan tiga kolom layanan sejajar di bawahnya.",
+    "risk": "Sangat akrab namun mudah tertukar dengan puluhan situs agensi kompetitor.",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "steer": true
+}

@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T08:11:00Z",
+  "title": "Design System: Prakarsa Advisory",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Lacquer Black",
+        "canonical": "oklch(10% 0 0)",
+        "tonalRamp": [
+          "oklch(10% 0 0)",
+          "oklch(20% 0 0)",
+          "oklch(32% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(58% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Charcoal Lacquer",
+        "canonical": "oklch(25% 0.003 95)",
+        "tonalRamp": [
+          "oklch(15% 0.003 95)",
+          "oklch(25% 0.003 95)",
+          "oklch(36% 0.003 95)",
+          "oklch(48% 0.003 95)",
+          "oklch(60% 0.003 95)",
+          "oklch(73% 0.003 95)",
+          "oklch(85% 0.003 95)",
+          "oklch(95% 0.003 95)"
+        ]
+      },
+      "silver-sheen": {
+        "role": "accent",
+        "displayName": "Forged Silver Sheen",
+        "canonical": "oklch(88% 0.006 95)",
+        "tonalRamp": [
+          "oklch(18% 0.006 95)",
+          "oklch(30% 0.006 95)",
+          "oklch(42% 0.006 95)",
+          "oklch(55% 0.006 95)",
+          "oklch(68% 0.006 95)",
+          "oklch(80% 0.006 95)",
+          "oklch(88% 0.006 95)",
+          "oklch(96% 0.006 95)"
+        ]
+      },
+      "gallery-ground": {
+        "role": "neutral",
+        "displayName": "Gallery Ground",
+        "canonical": "oklch(97.6% 0 0)",
+        "tonalRamp": [
+          "oklch(16% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(40% 0 0)",
+          "oklch(54% 0 0)",
+          "oklch(68% 0 0)",
+          "oklch(80% 0 0)",
+          "oklch(90% 0 0)",
+          "oklch(97.6% 0 0)"
+        ]
+      },
+      "alabaster-surface": {
+        "role": "neutral",
+        "displayName": "Alabaster Paper",
+        "canonical": "oklch(95.8% 0.006 95)",
+        "tonalRamp": [
+          "oklch(16% 0.006 95)",
+          "oklch(28% 0.006 95)",
+          "oklch(40% 0.006 95)",
+          "oklch(54% 0.006 95)",
+          "oklch(68% 0.006 95)",
+          "oklch(80% 0.006 95)",
+          "oklch(90% 0.006 95)",
+          "oklch(95.8% 0.006 95)"
+        ]
+      },
+      "pure-white": {
+        "role": "neutral",
+        "displayName": "Pure White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(18% 0 0)",
+          "oklch(30% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(82% 0 0)",
+          "oklch(92% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Graphite Secondary",
+        "canonical": "oklch(34.5% 0.004 95)",
+        "tonalRamp": [
+          "oklch(15% 0.004 95)",
+          "oklch(24% 0.004 95)",
+          "oklch(34.5% 0.004 95)",
+          "oklch(48% 0.004 95)",
+          "oklch(62% 0.004 95)",
+          "oklch(74% 0.004 95)",
+          "oklch(86% 0.004 95)",
+          "oklch(95% 0.004 95)"
+        ]
+      },
+      "placeholder-ink": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "oklch(46% 0.005 95)",
+        "tonalRamp": [
+          "oklch(16% 0.005 95)",
+          "oklch(28% 0.005 95)",
+          "oklch(38% 0.005 95)",
+          "oklch(46% 0.005 95)",
+          "oklch(60% 0.005 95)",
+          "oklch(74% 0.005 95)",
+          "oklch(86% 0.005 95)",
+          "oklch(95% 0.005 95)"
+        ]
+      },
+      "rule-hairline": {
+        "role": "neutral",
+        "displayName": "Hairline Stone",
+        "canonical": "oklch(86.5% 0.006 95)",
+        "tonalRamp": [
+          "oklch(16% 0.006 95)",
+          "oklch(28% 0.006 95)",
+          "oklch(42% 0.006 95)",
+          "oklch(55% 0.006 95)",
+          "oklch(68% 0.006 95)",
+          "oklch(78% 0.006 95)",
+          "oklch(86.5% 0.006 95)",
+          "oklch(95% 0.006 95)"
+        ]
+      },
+      "grid-hairline": {
+        "role": "neutral",
+        "displayName": "Blueprint Grid Line",
+        "canonical": "oklch(93.3% 0.005 95)",
+        "tonalRamp": [
+          "oklch(16% 0.005 95)",
+          "oklch(28% 0.005 95)",
+          "oklch(42% 0.005 95)",
+          "oklch(56% 0.005 95)",
+          "oklch(70% 0.005 95)",
+          "oklch(82% 0.005 95)",
+          "oklch(93.3% 0.005 95)",
+          "oklch(97% 0.005 95)"
+        ]
+      },
+      "error-ink": {
+        "role": "semantic",
+        "displayName": "Crimson Signal",
+        "canonical": "oklch(44.4% 0.177 26.9)",
+        "tonalRamp": [
+          "oklch(20% 0.11 26.9)",
+          "oklch(32% 0.15 26.9)",
+          "oklch(44.4% 0.177 26.9)",
+          "oklch(55% 0.17 26.9)",
+          "oklch(66% 0.14 26.9)",
+          "oklch(76% 0.10 26.9)",
+          "oklch(86% 0.06 26.9)",
+          "oklch(95% 0.02 26.9)"
+        ]
+      },
+      "error-surface": {
+        "role": "semantic",
+        "displayName": "Rose Paper",
+        "canonical": "oklch(97.1% 0.013 17.4)",
+        "tonalRamp": [
+          "oklch(20% 0.05 17.4)",
+          "oklch(32% 0.06 17.4)",
+          "oklch(45% 0.06 17.4)",
+          "oklch(58% 0.05 17.4)",
+          "oklch(70% 0.04 17.4)",
+          "oklch(82% 0.03 17.4)",
+          "oklch(91% 0.02 17.4)",
+          "oklch(97.1% 0.013 17.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Uppercase hero showroom statement anchored to the left thesis column."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section headings inside perforated header bars and split-column dossier headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Active bench pillar headings, methodology phase titles, and case template headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Deliverable specifications, FAQ answers, form inputs, and executive mandate copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase table headers, control labels, phase terms, and coordinate captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "inset-double-matte",
+        "value": "inset 0 0 0 4px #f7f7f7, inset 0 0 0 5px #020202",
+        "purpose": "Engraved inner hairline frame on case-study template containers; zero outer drop shadows are used."
+      }
+    ],
+    "motion": [
+      {
+        "name": "transition-toggle",
+        "value": "150ms ease",
+        "purpose": "Background and foreground inversion on bench tabs, segmented depth toggles, and checklist buttons."
+      },
+      {
+        "name": "transition-action",
+        "value": "160ms ease",
+        "purpose": "Background and ink transitions on primary buttons, outline buttons, navigation cells, and matrix tiles."
+      },
+      {
+        "name": "bench-reveal",
+        "value": "320ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Subtle vertical settle and opacity reveal when switching deliverable pillars or depth modes, disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1220px" },
+      { "name": "mobile-drawer", "value": "920px" },
+      { "name": "compact", "value": "600px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Lacquer Button",
+      "kind": "button",
+      "refersTo": "button-lacquer",
+      "description": "High-contrast lacquer black primary action block for hero pitching CTA and proposal submission.",
+      "html": "<button type=\"button\" class=\"ds-btn-lacquer\">JADWALKAN PITCHING</button>",
+      "css": ".ds-btn-lacquer { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 14px 28px; background: var(--ink-lacquer, #020202); color: var(--bg-gallery, #f7f7f7); font-family: var(--font-display, 'Host Grotesk', sans-serif); font-size: 17px; font-weight: 500; letter-spacing: 0.02em; text-transform: uppercase; border: 2px solid var(--ink-lacquer, #020202); border-radius: 0; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; } .ds-btn-lacquer:hover { background: #222220; } .ds-btn-lacquer:active { background: #020202; } .ds-btn-lacquer:focus-visible { outline: 3px solid var(--ink-lacquer, #020202); outline-offset: 2px; }"
+    },
+    {
+      "name": "Outline & Scope-Selected Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary framed action button that washes silver sheen on hover and inverts solid black when selected.",
+      "html": "<div style=\"display:flex;gap:12px;flex-wrap:wrap;\"><button type=\"button\" class=\"ds-btn-outline\">Tambahkan ke Proposal</button><button type=\"button\" class=\"ds-btn-outline is-selected\" aria-pressed=\"true\">Terpilih untuk Proposal</button></div>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; background: var(--bg-gallery, #f7f7f7); color: var(--ink-lacquer, #020202); font-family: var(--font-display, 'Host Grotesk', sans-serif); font-size: 15px; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; border: 2px solid var(--ink-lacquer, #020202); border-radius: 0; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; } .ds-btn-outline:hover { background: var(--bg-silver-sheen, #d9d8d3); } .ds-btn-outline.is-selected { background: var(--ink-lacquer, #020202); color: var(--bg-gallery, #f7f7f7); } .ds-btn-outline:focus-visible { outline: 3px solid var(--ink-lacquer, #020202); outline-offset: 2px; }"
+    },
+    {
+      "name": "Showroom Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-cell",
+      "description": "Partitioned top bar pairing the pierced-square brand mark with equal uppercase navigation cells.",
+      "html": "<header class=\"ds-header\"><div class=\"ds-brand\"><svg viewBox=\"0 0 36 36\" width=\"28\" height=\"28\" fill=\"none\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"32\" height=\"32\" fill=\"#020202\"/><rect x=\"8\" y=\"8\" width=\"9\" height=\"9\" fill=\"#FFFFFF\"/><rect x=\"21\" y=\"8\" width=\"7\" height=\"7\" fill=\"#FFFFFF\"/><rect x=\"8\" y=\"21\" width=\"7\" height=\"7\" fill=\"#FFFFFF\"/><rect x=\"19\" y=\"19\" width=\"9\" height=\"9\" fill=\"#020202\" stroke=\"#FFFFFF\" stroke-width=\"2\"/></svg><span class=\"ds-wordmark\">PRAKARSA ADVISORY</span></div><nav class=\"ds-nav\" aria-label=\"Navigasi contoh\"><a href=\"#layanan\" class=\"ds-nav-cell\">LAYANAN</a><a href=\"#metode\" class=\"ds-nav-cell\">METODE</a><a href=\"#proposal\" class=\"ds-nav-cell\">PROPOSAL</a></nav></header>",
+      "css": ".ds-header { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 64px; border: 2px solid var(--ink-lacquer, #020202); background-color: var(--bg-gallery, #f7f7f7); background-image: linear-gradient(to right, #e9e9e5 1px, transparent 1px), linear-gradient(to bottom, #e9e9e5 1px, transparent 1px); background-size: 48px 48px; font-family: var(--font-display, 'Host Grotesk', sans-serif); } .ds-brand { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-right: 2px solid var(--ink-lacquer, #020202); } .ds-wordmark { font-size: 16px; font-weight: 500; letter-spacing: 0.015em; color: var(--ink-lacquer, #020202); white-space: nowrap; } .ds-nav { display: grid; grid-template-columns: repeat(3, 1fr); } .ds-nav-cell { display: flex; align-items: center; justify-content: center; padding: 12px 10px; font-size: 14px; font-weight: 500; letter-spacing: 0.015em; text-transform: uppercase; color: var(--ink-lacquer, #020202); text-decoration: none; background: var(--bg-gallery, #f7f7f7); border-right: 2px solid var(--ink-lacquer, #020202); transition: background-color 160ms ease; } .ds-nav-cell:last-child { border-right: none; } .ds-nav-cell:hover { background: var(--bg-silver-sheen, #d9d8d3); } .ds-nav-cell:focus-visible { outline: 3px solid var(--ink-lacquer, #020202); outline-offset: -4px; }"
+    },
+    {
+      "name": "2x2 Showroom Matrix Tile",
+      "kind": "card",
+      "refersTo": "matrix-tile",
+      "description": "Interactive service-pillar matrix tiles that invert cleanly from gallery paper to lacquer black when selected.",
+      "html": "<div class=\"ds-matrix\"><button type=\"button\" class=\"ds-tile is-active\" aria-pressed=\"true\"><span class=\"ds-tile-num\">01</span><span class=\"ds-tile-title\">STRATEGI KORPORAT</span><ul class=\"ds-tile-list\"><li>Restrukturisasi Portofolio</li><li>Peta Jalan M&amp;A</li></ul></button><button type=\"button\" class=\"ds-tile\" aria-pressed=\"false\"><span class=\"ds-tile-num\">02</span><span class=\"ds-tile-title\">OPERASI</span><ul class=\"ds-tile-list\"><li>Optimasi Rantai Pasok</li><li>Efisiensi Biaya Unit</li></ul></button></div>",
+      "css": ".ds-matrix { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--ink-lacquer, #020202); font-family: var(--font-display, 'Host Grotesk', sans-serif); } .ds-tile { display: flex; flex-direction: column; align-items: flex-start; text-align: left; padding: 24px 20px; background: var(--bg-gallery, #f7f7f7); color: var(--ink-lacquer, #020202); border: none; border-right: 2px solid var(--ink-lacquer, #020202); border-radius: 0; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; } .ds-tile:last-child { border-right: none; } .ds-tile:hover:not(.is-active) { background: var(--bg-silver-sheen, #d9d8d3); } .ds-tile.is-active { background: var(--ink-lacquer, #020202); color: var(--bg-gallery, #f7f7f7); } .ds-tile:focus-visible { outline: 3px solid var(--ink-lacquer, #020202); outline-offset: -4px; } .ds-tile.is-active:focus-visible { outline-color: var(--bg-gallery, #f7f7f7); outline-offset: -6px; } .ds-tile-num { font-size: 22px; font-weight: 400; line-height: 1; margin-bottom: 10px; } .ds-tile-title { font-size: 18px; font-weight: 500; line-height: 1.1; text-transform: uppercase; margin-bottom: 10px; } .ds-tile-list { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 1.4; } .ds-tile-list li { position: relative; padding-left: 12px; } .ds-tile-list li::before { content: \"•\"; position: absolute; left: 0; }"
+    },
+    {
+      "name": "Numbered Bench Tab & Segmented Toggle",
+      "kind": "chip",
+      "refersTo": "bench-tab",
+      "description": "Paired tabular code tabs and segmented depth controls using 150ms solid black state inversion.",
+      "html": "<div class=\"ds-bench-controls\"><div class=\"ds-tabs\" role=\"tablist\"><button type=\"button\" role=\"tab\" class=\"ds-bench-tab is-active\" aria-selected=\"true\"><span class=\"ds-tab-code\">01</span><span>Strategi Korporat</span></button><button type=\"button\" role=\"tab\" class=\"ds-bench-tab\" aria-selected=\"false\"><span class=\"ds-tab-code\">02</span><span>Operasi</span></button></div><div class=\"ds-segmented\"><button type=\"button\" class=\"ds-cell-toggle is-active\" aria-pressed=\"true\">Ringkasan Eksekutif</button><button type=\"button\" class=\"ds-cell-toggle\" aria-pressed=\"false\">Rincian Teknis</button></div></div>",
+      "css": ".ds-bench-controls { display: flex; flex-direction: column; gap: 14px; font-family: var(--font-body, 'Host Grotesk', sans-serif); } .ds-tabs { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--ink-lacquer, #020202); } .ds-bench-tab { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 12px 16px; border: none; border-right: 2px solid var(--ink-lacquer, #020202); background: var(--bg-gallery, #f7f7f7); color: var(--ink-lacquer, #020202); font-size: 15px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-bench-tab:last-child { border-right: none; } .ds-bench-tab:hover:not(.is-active) { background: var(--bg-silver-sheen, #d9d8d3); } .ds-bench-tab.is-active { background: var(--ink-lacquer, #020202); color: var(--bg-gallery, #f7f7f7); } .ds-tab-code { font-variant-numeric: tabular-nums; font-size: 13px; padding: 2px 6px; border: 1px solid currentColor; } .ds-segmented { display: inline-flex; border: 2px solid var(--ink-lacquer, #020202); align-self: flex-start; } .ds-cell-toggle { min-height: 44px; padding: 10px 16px; border: none; border-right: 2px solid var(--ink-lacquer, #020202); background: var(--bg-gallery, #f7f7f7); color: var(--ink-lacquer, #020202); font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-cell-toggle:last-child { border-right: none; } .ds-cell-toggle:hover:not(.is-active) { background: var(--bg-silver-sheen, #d9d8d3); } .ds-cell-toggle.is-active { background: var(--ink-lacquer, #020202); color: var(--bg-gallery, #f7f7f7); } .ds-bench-tab:focus-visible, .ds-cell-toggle:focus-visible { outline: 3px solid var(--ink-lacquer, #020202); outline-offset: -4px; } .ds-bench-tab.is-active:focus-visible, .ds-cell-toggle.is-active:focus-visible { outline-color: var(--bg-gallery, #f7f7f7); }"
+    },
+    {
+      "name": "Pierced-Border Header & Double-Matte Case Frame",
+      "kind": "custom",
+      "refersTo": "case-frame",
+      "description": "Signature Wiener Werkstatte perforated 6px border band paired with an engraved inset double-matte case frame.",
+      "html": "<div class=\"ds-dossier-sample\"><div class=\"ds-pierced-header\"><h3 class=\"ds-section-title\">Kerangka Studi Kasus</h3><p class=\"ds-section-lead\">Slot siap-isi tanpa metrik atau klien fiktif.</p></div><article class=\"ds-case-frame\"><div class=\"ds-case-meta\"><span class=\"ds-placeholder-tag\">[TEMPLATE KASUS 01: ISI PROYEK RIIL]</span><span>SEKTOR: [MANUFAKTUR]</span></div><h4 class=\"ds-case-title\">[Judul Proyek Terverifikasi]</h4></article></div>",
+      "css": ".ds-dossier-sample { font-family: var(--font-body, 'Host Grotesk', sans-serif); border: 2px solid var(--ink-lacquer, #020202); background: var(--bg-gallery, #f7f7f7); } .ds-pierced-header { position: relative; padding: 24px 20px 18px; background: var(--bg-alabaster, #f2f1ed); border-bottom: 2px solid var(--ink-lacquer, #020202); } .ds-pierced-header::before { content: \"\"; position: absolute; top: 0; left: 0; right: 0; height: 8px; background-image: repeating-linear-gradient(to right, #020202 0, #020202 6px, #ffffff 6px, #ffffff 12px); border-bottom: 1px solid #020202; } .ds-section-title { margin: 0 0 6px 0; font-size: 22px; font-weight: 700; color: var(--ink-lacquer, #020202); } .ds-section-lead { margin: 0; font-size: 15px; color: var(--ink-secondary, #3a3a37); } .ds-case-frame { margin: 20px; padding: 22px; border: 2px solid var(--ink-lacquer, #020202); box-shadow: inset 0 0 0 4px var(--bg-gallery, #f7f7f7), inset 0 0 0 5px var(--ink-lacquer, #020202); background: var(--bg-gallery, #f7f7f7); } .ds-case-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; font-size: 12px; font-weight: 600; color: var(--ink-secondary, #3a3a37); } .ds-placeholder-tag { display: inline-block; padding: 3px 8px; font-size: 11.5px; font-weight: 600; background: linear-gradient(135deg, #f2f1ed 0%, #d9d8d3 52%, #e9e8e4 100%); border: 1px solid #020202; color: #020202; } .ds-case-title { margin: 0; font-size: 18px; font-weight: 700; color: var(--ink-lacquer, #020202); }"
+    },
+    {
+      "name": "Orthogonal Form Input & Validation State",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Zero-radius 2px bordered text input with default gallery paper state and crimson validation feedback.",
+      "html": "<div class=\"ds-field-stack\"><div class=\"ds-field\"><label for=\"ds-name\">Nama Pengambil Keputusan *</label><input id=\"ds-name\" type=\"text\" placeholder=\"Nama lengkap Anda\"></div><div class=\"ds-field\"><label for=\"ds-email\">Email Perusahaan *</label><input id=\"ds-email\" type=\"email\" value=\"budi@\" aria-invalid=\"true\"><span class=\"ds-field-error\">Masukkan alamat email bisnis yang valid.</span></div></div>",
+      "css": ".ds-field-stack { display: grid; gap: 14px; font-family: var(--font-body, 'Host Grotesk', sans-serif); } .ds-field { display: flex; flex-direction: column; gap: 6px; } .ds-field label { font-size: 14px; font-weight: 600; color: var(--ink-lacquer, #020202); } .ds-field input { width: 100%; min-height: 48px; padding: 12px 14px; border: 2px solid var(--ink-lacquer, #020202); background: var(--bg-gallery, #f7f7f7); color: var(--ink-lacquer, #020202); font-size: 15.5px; border-radius: 0; } .ds-field input::placeholder { color: #595954; } .ds-field input:focus-visible { outline: 3px solid var(--ink-lacquer, #020202); outline-offset: 2px; } .ds-field input[aria-invalid=\"true\"] { border-color: var(--ink-error, #991b1b); background: var(--bg-error, #fef2f2); } .ds-field-error { font-size: 13.5px; font-weight: 600; color: var(--ink-error, #991b1b); }"
+    },
+    {
+      "name": "Honest Draft Placeholder Badge",
+      "kind": "chip",
+      "refersTo": "placeholder-tag",
+      "description": "Brushed silver-sheen rectangular badge flagging simulated or ready-to-fill pitching slots.",
+      "html": "<div style=\"display:flex;gap:10px;flex-wrap:wrap;\"><span class=\"ds-tag\">CONTOH LINGKUP PITCH</span><span class=\"ds-tag\">SIAP KIRIM / SALIN</span></div>",
+      "css": ".ds-tag { display: inline-block; padding: 3px 8px; font-family: var(--font-body, 'Host Grotesk', sans-serif); font-size: 12px; font-weight: 600; letter-spacing: 0.03em; background: linear-gradient(135deg, #f2f1ed 0%, #d9d8d3 52%, #e9e8e4 100%); border: 1px solid var(--ink-lacquer, #020202); color: var(--ink-lacquer, #020202); border-radius: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Wiener Werkstatte Gridsmith Showroom",
+    "overview": "This design system treats a B2B strategic consultancy profile as a physical architectural showroom rather than a generic SaaS marketing stack. Every surface operates in strict light mode (`color-scheme: light only`) so executive decision makers can inspect service scopes, deliverables, and proposal briefs clearly under boardroom projectors or daylight office lighting. Structure comes from continuous `2px` black lacquer partitions, exposed orthogonal seams, and alternating gallery paper grounds that frame content with drafting-table discipline.\n\nInstead of decorative drop shadows, pastel gradients, or rounded pill cards, hierarchy relies on scale contrast, crisp geometric inversion, and restrained metallic warmth. Interactive tiles, tabs, and primary actions flip cleanly from light gallery paper to solid lacquer black, while forged silver sheen highlights mark hover states, mandate callouts, and honest draft-placeholder tags.",
+    "keyCharacteristics": [
+      "Binding light-mode gallery canvas (`#f7f7f7` and `#f2f1ed`) with zero dark mode theme or surface inversion outside active interactive cells.",
+      "Continuous `2px` lacquer black (`#020202`) orthogonal grid partitions replacing floating cards and ambient drop shadows.",
+      "Signature pierced-square perforated border strip (`6px` black and `6px` pure white `#ffffff` repeating lattice) crowning every major section header bar.",
+      "Single geometric sans-serif typeface (`Host Grotesk`) spanning condensed display headlines, modular pillar tiles, and dense tabular deliverable specifications.",
+      "Transparent draft-data labeling via bordered metallic silver-sheen badges (`CONTOH LINGKUP PITCH`, `[TEMPLATE KASUS 01: ISI PROYEK RIIL]`)."
+    ],
+    "rules": [
+      {
+        "name": "The Light-Mode Showroom Rule",
+        "body": "Never introduce a dark theme, dark page background, or user-facing dark-mode toggle. Lacquer Black (`#020202`) is reserved for structural grid lines, ink, primary buttons, and active selection states.",
+        "section": "colors"
+      },
+      {
+        "name": "The Chromatic Restraint Rule",
+        "body": "Chromatic color is forbidden outside validation and submission errors (`#991b1b` on `#fef2f2`). All emphasis, hover feedback, and section separation must operate within the gallery paper, alabaster, silver sheen, and lacquer black register.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single-Face Authority Rule",
+        "body": "Do not pair `Host Grotesk` with decorative serifs or monospace body overrides. Keep numeric codes and deliverable stage columns aligned using `font-variant-numeric: tabular-nums`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Edge-to-Edge Partition Rule",
+        "body": "Sections span full viewport width and touch edge to edge; content breathing room lives inside each cell (`20px` to `76px` internal padding), never outside the grid frame.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-Grid Inversion Rule",
+        "body": "Never apply blurred `box-shadow`, `backdrop-filter`, or vertical `translateY` hover lifts to cards or buttons. Communicate hierarchy through tonal plane shifts and crisp `#020202` state inversion.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Zero-Radius Orthogonal Rule",
+        "body": "`border-radius` is always `0px` across all interactive controls, inputs, badges, and containers. Never introduce rounded pills or softened corners.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep every surface in light mode (`#f7f7f7`, `#f2f1ed`, `#ffffff`) with `color-scheme: light only` and minimum `44px` tap targets on all interactive controls.",
+      "Do separate adjacent modules using shared `2px solid #020202` grid borders rather than card spacing gaps and drop shadows.",
+      "Do crown major section header bars with the `8px` pierced-square perforated border motif (`6px` black / `6px` white alternating strip).",
+      "Do invert active interactive cells (matrix tiles, bench tabs, segmented toggles, selected scope buttons) completely to `#020202` background with `#f7f7f7` text and inset focus rings.",
+      "Do label unverified or sample pitching data honestly with bordered silver-sheen `placeholder-tag` badges."
+    ],
+    "donts": [
+      "Don't introduce dark mode, dark page sections, or glowing gradient cards anywhere in the product.",
+      "Don't add `border-radius` above `0px`, blurred `box-shadow` elevation, or `translateY` hover lift animations to buttons or cards.",
+      "Don't use chromatic colors outside `#991b1b` / `#fef2f2` validation and submission error states.",
+      "Don't duplicate adjacent `2px` cell borders where tiles or columns meet (strip trailing right/bottom rules on edge cells so dividers stay `2px`).",
+      "Don't strip `prefers-reduced-motion: reduce` safeguards or `@media print` dossier overrides when adding interactive transitions."
+    ]
+  }
+}

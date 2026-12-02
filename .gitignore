@@ -1,0 +1,7 @@
+# Browser review temp profiles, question server logs, and intermediate diff regions
+.impeccable/review/.chrome-*/
+.impeccable/review/diff/
+.impeccable/build/hero-attempts/
+.impeccable/questions/
+.DS_Store
+Thumbs.db

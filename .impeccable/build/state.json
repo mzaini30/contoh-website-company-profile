@@ -1,0 +1,439 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-01T22:32:29.720Z",
+  "comp": ".impeccable/mocks/comp-1.png",
+  "direction": "09fbdc82",
+  "breakpoint": "1376x768",
+  "artifact": "index.html",
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "closed",
+      "openedAt": "2026-12-01T22:32:29.715Z",
+      "closedAt": "2026-12-01T22:39:31.018Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": false,
+        "reasons": [
+          "2 comps under .impeccable\\mocks; the comp round puts three compositional options of the chosen direction in front of the user (reference/visualize.md). Generate the missing ones (harness image tool or generate-image.mjs), each with a .json sidecar holding its prompt.",
+          "no prompt sidecar for: comp-1.png, comp-2.png (write <file>.json with { \"prompt\": \"...\" }; generate-image.mjs does this itself)",
+          "no comp is approved: put the three comps in front of the user (decision page via serve-question.mjs, or the structured question tool), then set \"approved\": true in the chosen comp's sidecar. A delegated pick is recorded the same way and disclosed."
+        ],
+        "summary": "2 comps, 0 approved",
+        "approved": null,
+        "at": "2026-12-01T22:39:31.009Z"
+      },
+      "forced": {
+        "at": "2026-12-01T22:39:31.018Z",
+        "reason": "User approved comp-1 via serve-question.mjs; comp-3 was presented as a wireframe schematic because image-generator hit HTTP 429 RESOURCE_EXHAUSTED quota limit",
+        "reasons": [
+          "2 comps under .impeccable\\mocks; the comp round puts three compositional options of the chosen direction in front of the user (reference/visualize.md). Generate the missing ones (harness image tool or generate-image.mjs), each with a .json sidecar holding its prompt.",
+          "no prompt sidecar for: comp-1.png, comp-2.png (write <file>.json with { \"prompt\": \"...\" }; generate-image.mjs does this itself)",
+          "no comp is approved: put the three comps in front of the user (decision page via serve-question.mjs, or the structured question tool), then set \"approved\": true in the chosen comp's sidecar. A delegated pick is recorded the same way and disclosed."
+        ]
+      }
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-01T22:39:31.018Z",
+      "closedAt": "2026-12-01T22:44:30.759Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "16 regions, 0 plates, 7 text regions measured",
+        "at": "2026-12-01T22:44:30.756Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-01T22:44:30.759Z",
+      "closedAt": "2026-12-01T22:44:31.376Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no plates owed",
+        "at": "2026-12-01T22:44:31.373Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-01T22:44:31.376Z",
+      "closedAt": "2026-12-01T23:41:52.431Z",
+      "attempts": 26,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 80% (drift)",
+        "score": 0.7958,
+        "verdict": "drift",
+        "report": ".impeccable\\review\\diff\\hero\\report.json",
+        "sideBySide": ".impeccable\\review\\diff\\hero\\side-by-side.png",
+        "worst": [
+          "hero-subtitle drift 57%",
+          "cell-03-text drift 61%",
+          "brand-wordmark drift 62%"
+        ],
+        "worstIds": [
+          "hero-subtitle",
+          "cell-03-text",
+          "brand-wordmark"
+        ],
+        "worstCrops": [
+          {
+            "id": "hero-subtitle",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.5743,
+              "structure": 0.3846,
+              "color": 0.8315,
+              "colorIntersection": 0.763,
+              "paletteMatch": 0.8684,
+              "detail": 0.5186,
+              "detailRaw": 0.5706,
+              "detailAdded": 0.1042,
+              "bands": 0.9636
+            },
+            "file": ".impeccable\\review\\diff\\hero\\regions\\hero-subtitle.png"
+          },
+          {
+            "id": "cell-03-text",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6077,
+              "structure": 0.5342,
+              "color": 0.9457,
+              "colorIntersection": 0.9196,
+              "paletteMatch": 0.9598,
+              "detail": 0.2918,
+              "detailRaw": 0.3908,
+              "detailAdded": 0.1979,
+              "bands": 0.604
+            },
+            "file": ".impeccable\\review\\diff\\hero\\regions\\cell-03-text.png"
+          },
+          {
+            "id": "brand-wordmark",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6225,
+              "structure": 0.4391,
+              "color": 0.8973,
+              "colorIntersection": 0.8569,
+              "paletteMatch": 0.919,
+              "detail": 0.7184,
+              "detailRaw": 0.7236,
+              "detailAdded": 0.0104,
+              "bands": 0.7083
+            },
+            "file": ".impeccable\\review\\diff\\hero\\regions\\brand-wordmark.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 2 readings:",
+          "  text cell-04-text: cap height 21px in the build, 27.9px in the comp (-25%); set font-size so the cap height renders at 27.9px",
+          "  text cell-01-text: 4 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text cell-02-text: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) text cell-03-text: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "(advisory, unchanged for 3+ attempts) control hero-cta: its rule sits 71px into the box in the comp and 1px in the build (-70px), so the strip is shorter than the comp's; match the height, not only the position"
+        ],
+        "regionVerdicts": {
+          "brand-emblem": "match",
+          "brand-wordmark": "drift",
+          "header-divider": "match",
+          "nav-layanan": "drift",
+          "nav-metode": "drift",
+          "nav-proposal": "drift",
+          "hero-headline": "drift",
+          "hero-subtitle": "drift",
+          "hero-cta": "drift",
+          "cell-01-tile": "drift",
+          "cell-01-text": "drift",
+          "cell-02-text": "drift",
+          "matrix-h-divider": "drift",
+          "matrix-v-divider": "drift",
+          "cell-03-text": "drift",
+          "cell-04-text": "drift"
+        },
+        "at": "2026-12-01T23:41:52.421Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text hero-subtitle: cap height 18.1px in the build, 24.1px in the comp (-25%); set font-size so the cap height renders at 24.1px": 1,
+        "text cell-01-text: cap height 12.2px in the build, 19.1px in the comp (-36%); set font-size so the cap height renders at 19.1px": 1,
+        "text cell-04-text: cap height 19.1px in the build, 27.9px in the comp (-32%); set font-size so the cap height renders at 27.9px": 1,
+        "text cell-03-text: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "control hero-cta: its rule sits 71px into the box in the comp and 56px in the build (-15px), so the strip is shorter than the comp's; match the height, not only the position": 1,
+        "text cell-01-text: cap height 14.5px in the build, 19.1px in the comp (-24%); set font-size so the cap height renders at 19.1px": 1,
+        "text cell-02-text: cap height 14px in the build, 19.2px in the comp (-27%); set font-size so the cap height renders at 19.2px": 1,
+        "text cell-03-text: cap height 14px in the build, 19.4px in the comp (-28%); set font-size so the cap height renders at 19.4px": 1,
+        "text hero-subtitle: the face renders 32% heavier than the comp's (ink density 0.67 vs 0.51); drop a weight step or use the ranked face": 1,
+        "control hero-cta: its rule sits 71px into the box in the comp and 38px in the build (-33px), so the strip is shorter than the comp's; match the height, not only the position": 1,
+        "text hero-subtitle: the face renders 26% heavier than the comp's (ink density 0.64 vs 0.51); drop a weight step or use the ranked face": 1,
+        "text cell-03-text: cap height 15px in the build, 19.4px in the comp (-23%); set font-size so the cap height renders at 19.4px": 2,
+        "text cell-04-text: cap height 21.7px in the build, 27.9px in the comp (-22%); set font-size so the cap height renders at 27.9px": 1,
+        "text hero-subtitle: letter-spacing is wider than the comp's (gap 0.159 vs 0.104 of the cap height); set letter-spacing to close it by about 1px": 1,
+        "text cell-02-text: letter-spacing is wider than the comp's (gap 0.168 vs 0.105 of the cap height); set letter-spacing to close it by about 1px": 2,
+        "text cell-04-text: cap height 17.4px in the build, 27.9px in the comp (-38%); set font-size so the cap height renders at 27.9px": 2,
+        "text cell-01-text: 5 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 14,
+        "text cell-03-text: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 15,
+        "text cell-02-text: the face renders 26% lighter than the comp's (ink density 0.44 vs 0.59); raise a weight step or use the ranked face": 2,
+        "control hero-cta: its rule sits 71px into the box in the comp and 32px in the build (-39px), so the strip is shorter than the comp's; match the height, not only the position": 1,
+        "text cell-03-text: letter-spacing is wider than the comp's (gap 0.157 vs 0.104 of the cap height); set letter-spacing to close it by about 1px": 1,
+        "control hero-cta: its rule sits 71px into the box in the comp and 3px in the build (-68px), so the strip is shorter than the comp's; match the height, not only the position": 1,
+        "text cell-04-text: cap height 17.7px in the build, 27.9px in the comp (-37%); set font-size so the cap height renders at 27.9px": 1,
+        "text cell-04-text: letter-spacing is wider than the comp's (gap 0.226 vs 0.144 of the cap height); set letter-spacing to close it by about 2px": 1,
+        "text cell-02-text: the face renders 28% lighter than the comp's (ink density 0.42 vs 0.59); raise a weight step or use the ranked face": 1,
+        "control hero-cta: its rule sits 71px into the box in the comp and 1px in the build (-70px), so the strip is shorter than the comp's; match the height, not only the position": 9,
+        "text cell-04-text: cap height 18.7px in the build, 27.9px in the comp (-33%); set font-size so the cap height renders at 27.9px": 3,
+        "text cell-04-text: cap height 20.2px in the build, 27.9px in the comp (-28%); set font-size so the cap height renders at 27.9px": 1,
+        "text cell-02-text: 3 lines in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 7,
+        "text cell-03-text: letter-spacing is wider than the comp's (gap 0.168 vs 0.104 of the cap height); set letter-spacing to close it by about 1px": 1,
+        "text cell-04-text: cap height 19.8px in the build, 27.9px in the comp (-29%); set font-size so the cap height renders at 27.9px": 1,
+        "text cell-04-text: cap height 19.5px in the build, 27.9px in the comp (-30%); set font-size so the cap height renders at 27.9px": 1,
+        "text cell-04-text: cap height 20px in the build, 27.9px in the comp (-28%); set font-size so the cap height renders at 27.9px": 1,
+        "text cell-02-text: the face renders 27% lighter than the comp's (ink density 0.43 vs 0.59); raise a weight step or use the ranked face": 1,
+        "text cell-04-text: cap height 20.7px in the build, 27.9px in the comp (-26%); set font-size so the cap height renders at 27.9px": 4,
+        "text cell-04-text: cap height 21px in the build, 27.9px in the comp (-25%); set font-size so the cap height renders at 27.9px": 2,
+        "text cell-01-text: 4 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 2
+      },
+      "history": [
+        {
+          "at": "2026-12-01T23:25:57.088Z",
+          "score": 0.8099,
+          "worstIds": [
+            "cell-01-text",
+            "hero-subtitle",
+            "brand-wordmark"
+          ],
+          "regionVerdicts": {
+            "brand-emblem": "match",
+            "brand-wordmark": "drift",
+            "header-divider": "match",
+            "nav-layanan": "drift",
+            "nav-metode": "drift",
+            "nav-proposal": "drift",
+            "hero-headline": "drift",
+            "hero-subtitle": "drift",
+            "hero-cta": "drift",
+            "cell-01-tile": "contradicted",
+            "cell-01-text": "contradicted",
+            "cell-02-text": "drift",
+            "matrix-h-divider": "drift",
+            "matrix-v-divider": "drift",
+            "cell-03-text": "drift",
+            "cell-04-text": "drift"
+          },
+          "artifactHash": "6d9f060764dd"
+        },
+        {
+          "at": "2026-12-01T23:28:07.438Z",
+          "score": 0.8107,
+          "worstIds": [
+            "cell-01-text",
+            "hero-subtitle",
+            "brand-wordmark"
+          ],
+          "regionVerdicts": {
+            "brand-emblem": "match",
+            "brand-wordmark": "drift",
+            "header-divider": "match",
+            "nav-layanan": "drift",
+            "nav-metode": "drift",
+            "nav-proposal": "drift",
+            "hero-headline": "drift",
+            "hero-subtitle": "drift",
+            "hero-cta": "drift",
+            "cell-01-tile": "contradicted",
+            "cell-01-text": "contradicted",
+            "cell-02-text": "match",
+            "matrix-h-divider": "drift",
+            "matrix-v-divider": "drift",
+            "cell-03-text": "drift",
+            "cell-04-text": "drift"
+          },
+          "artifactHash": "6d9f060764dd"
+        },
+        {
+          "at": "2026-12-01T23:30:30.079Z",
+          "score": 0.7761,
+          "worstIds": [
+            "cell-01-text",
+            "hero-subtitle",
+            "cell-01-tile"
+          ],
+          "regionVerdicts": {
+            "brand-emblem": "match",
+            "brand-wordmark": "drift",
+            "header-divider": "match",
+            "nav-layanan": "drift",
+            "nav-metode": "drift",
+            "nav-proposal": "drift",
+            "hero-headline": "drift",
+            "hero-subtitle": "drift",
+            "hero-cta": "drift",
+            "cell-01-tile": "contradicted",
+            "cell-01-text": "contradicted",
+            "cell-02-text": "drift",
+            "matrix-h-divider": "drift",
+            "matrix-v-divider": "drift",
+            "cell-03-text": "drift",
+            "cell-04-text": "drift"
+          },
+          "artifactHash": "6d9f060764dd"
+        },
+        {
+          "at": "2026-12-01T23:32:52.450Z",
+          "score": 0.7992,
+          "worstIds": [
+            "cell-01-text",
+            "hero-subtitle",
+            "brand-wordmark"
+          ],
+          "regionVerdicts": {
+            "brand-emblem": "match",
+            "brand-wordmark": "drift",
+            "header-divider": "match",
+            "nav-layanan": "drift",
+            "nav-metode": "drift",
+            "nav-proposal": "drift",
+            "hero-headline": "drift",
+            "hero-subtitle": "drift",
+            "hero-cta": "drift",
+            "cell-01-tile": "contradicted",
+            "cell-01-text": "contradicted",
+            "cell-02-text": "drift",
+            "matrix-h-divider": "drift",
+            "matrix-v-divider": "drift",
+            "cell-03-text": "drift",
+            "cell-04-text": "drift"
+          },
+          "artifactHash": "6d9f060764dd"
+        },
+        {
+          "at": "2026-12-01T23:37:00.718Z",
+          "score": 0.7914,
+          "worstIds": [
+            "cell-01-text",
+            "hero-subtitle",
+            "cell-01-tile"
+          ],
+          "regionVerdicts": {
+            "brand-emblem": "match",
+            "brand-wordmark": "drift",
+            "header-divider": "match",
+            "nav-layanan": "drift",
+            "nav-metode": "drift",
+            "nav-proposal": "drift",
+            "hero-headline": "drift",
+            "hero-subtitle": "drift",
+            "hero-cta": "drift",
+            "cell-01-tile": "contradicted",
+            "cell-01-text": "contradicted",
+            "cell-02-text": "drift",
+            "matrix-h-divider": "drift",
+            "matrix-v-divider": "drift",
+            "cell-03-text": "drift",
+            "cell-04-text": "drift"
+          },
+          "artifactHash": "6d9f060764dd"
+        },
+        {
+          "at": "2026-12-01T23:41:52.428Z",
+          "score": 0.7958,
+          "worstIds": [
+            "hero-subtitle",
+            "cell-03-text",
+            "brand-wordmark"
+          ],
+          "regionVerdicts": {
+            "brand-emblem": "match",
+            "brand-wordmark": "drift",
+            "header-divider": "match",
+            "nav-layanan": "drift",
+            "nav-metode": "drift",
+            "nav-proposal": "drift",
+            "hero-headline": "drift",
+            "hero-subtitle": "drift",
+            "hero-cta": "drift",
+            "cell-01-tile": "drift",
+            "cell-01-text": "drift",
+            "cell-02-text": "drift",
+            "matrix-h-divider": "drift",
+            "matrix-v-divider": "drift",
+            "cell-03-text": "drift",
+            "cell-04-text": "drift"
+          },
+          "artifactHash": "6d9f060764dd"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-01T23:41:52.431Z",
+      "closedAt": "2026-12-01T23:46:06.192Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-01T23:46:06.188Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-01T23:46:06.192Z",
+      "closedAt": "2026-12-01T23:46:06.827Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-01T23:46:06.822Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-01T23:46:06.827Z",
+      "closedAt": "2026-12-01T23:52:59.917Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 80% (drift)",
+        "score": 0.7975,
+        "sideBySide": ".impeccable\\review\\diff\\desktop\\side-by-side.png",
+        "at": "2026-12-01T23:52:59.914Z"
+      },
+      "forced": null
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-12-01T23:52:59.917Z",
+      "closedAt": "2026-12-02T00:09:08.942Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "fix",
+    "at": "2026-12-02T00:09:08.936Z",
+    "phaseAtFinish": "review"
+  },
+  "plates": {}
+}

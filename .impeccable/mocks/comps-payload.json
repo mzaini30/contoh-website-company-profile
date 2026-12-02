@@ -1,0 +1,78 @@
+{
+  "title": "Pilih Komposisi Layout Company Profile",
+  "question": "Komposisi untuk arah visual Wiener Werkstätte Grid Showroom siap dipilih. Catatan: kuota generator gambar baru saja habis (reset ~5 jam), sehingga Comp 1 & Comp 2 tampil penuh sementara Comp 3 tampil sebagai skema tata letak.",
+  "options": [
+    {
+      "id": "comp-1",
+      "label": "Split Showroom & Matriks Interaktif 2x2",
+      "kicker": "SIAP BANGUN LANGSUNG",
+      "thesis": "Layar pembuka dibagi tegas dua sisi: narasi tesis eksekutif di kiri dan matriks interaktif 2x2 di kanan dengan sel aktif hitam solid.",
+      "palette": [
+        "#FFFFFF",
+        "#121212",
+        "#8C8C88",
+        "#E6E4DF"
+      ],
+      "materials": [
+        "dasar putih murni",
+        "garis ortogonal hitam lak",
+        "sel matriks aktif solid"
+      ],
+      "viewport": "Judul besar ARSITEKTUR KEPUTUSAN BISNIS di kiri dengan CTA JADWALKAN PITCHING, bersisian langsung dengan kotak 2x2 pilar layanan interaktif di kanan. Seluruh elemen dibangun 100% di kode tanpa ketergantungan gambar baru.",
+      "risk": "Lebih minimal dari bingkai kisi berlubang, namun bisa ditambah bingkai kisi berlubang halus di CSS.",
+      "comp": ".impeccable/mocks/comp-1.png"
+    },
+    {
+      "id": "comp-2",
+      "label": "Masthead Berbingkai Kisi & Plat Arsitektural",
+      "kicker": "PLAT FOTO STUDIO",
+      "thesis": "Bingkai kisi berlubang mengelilingi hero berisi judul arsitektural, dua CTA, dan plat foto benda arsitektur monokrom, langsung disambung 4 kolom pilar layanan di bawahnya.",
+      "palette": [
+        "#F4F3EF",
+        "#FFFFFF",
+        "#111111",
+        "#D9D8D3"
+      ],
+      "materials": [
+        "putih galeri",
+        "kisi persegi berlubang",
+        "kilau perak tempa"
+      ],
+      "viewport": "Header berkisi dengan tab PROFIL aktif hitam solid, spanduk hero berbingkai kisi (teks kiri + plat blok aluminium kanan), dan strip 4 pilar bernomor di bawah.",
+      "risk": "Memiliki plat foto di kanan yang butuh generator gambar baru; jika dipilih saat kuota habis, sisi kanan akan diterjemahkan menjadi panel metrik/skema arsitektural interaktif.",
+      "comp": ".impeccable/mocks/comp-2.png"
+    },
+    {
+      "id": "comp-3",
+      "label": "Dossier Monumental & Bangku 4 Kolom",
+      "thesis": "Kartus judul penuh di bagian atas dengan modul simulasi lingkup pitch, bertumpu di atas 4 kolom layanan horizontal berdampingan.",
+      "palette": [
+        "#FFFFFF",
+        "#F3F2EE",
+        "#111111",
+        "#D9D8D3"
+      ],
+      "materials": [
+        "kartus bergaris ganda",
+        "kertas alabaster",
+        "lencana perak tempa"
+      ],
+      "viewport": "Judul lebar penuh di dalam kartus bergaris ganda di kiri atas, kotak simulasi lingkup pitch di kanan atas, dan 4 kolom layanan vertikal sejajar di paruh bawah.",
+      "risk": "Kepadatan teks di paruh bawah lebih tinggi sehingga menuntut ringkasan deliverable yang sangat disiplin.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          { "label": "Header Berkisi + Navigasi", "x": 0, "y": 0, "w": 12, "h": 1 },
+          { "label": "Kartus Judul Monumental", "x": 0, "y": 1, "w": 7, "h": 4 },
+          { "label": "Simulasi Lingkup Pitch", "x": 7, "y": 1, "w": 5, "h": 4, "accent": true },
+          { "label": "01 Strategi (Aktif)", "x": 0, "y": 5, "w": 3, "h": 5, "accent": true },
+          { "label": "02 Operasi", "x": 3, "y": 5, "w": 3, "h": 5 },
+          { "label": "03 Riset Pasar", "x": 6, "y": 5, "w": 3, "h": 5 },
+          { "label": "04 Tata Kelola", "x": 9, "y": 5, "w": 3, "h": 5 }
+        ]
+      }
+    }
+  ],
+  "steer": true
+}

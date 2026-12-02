@@ -1,0 +1,21 @@
+{
+  "allowUncovered": true,
+  "regions": [
+    { "id": "brand-emblem", "kind": "chrome", "grid": "A0:A1", "note": "2x2 square-punched geometric emblem in top-left header cell" },
+    { "id": "brand-wordmark", "kind": "text", "grid": "B0:D1", "note": "PRAKARSA ADVISORY uppercase wordmark in header" },
+    { "id": "header-divider", "kind": "chrome", "box": { "x": 0.0, "y": 0.124, "w": 1.0, "h": 0.012 }, "note": "Full-width horizontal black architectural rule below header" },
+    { "id": "nav-layanan", "kind": "control", "box": { "x": 0.515, "y": 0.0, "w": 0.158, "h": 0.13 }, "note": "LAYANAN navigation cell" },
+    { "id": "nav-metode", "kind": "control", "box": { "x": 0.673, "y": 0.0, "w": 0.160, "h": 0.13 }, "note": "METODE navigation cell" },
+    { "id": "nav-proposal", "kind": "control", "box": { "x": 0.833, "y": 0.0, "w": 0.167, "h": 0.13 }, "note": "PROPOSAL navigation cell" },
+    { "id": "hero-headline", "kind": "text", "grid": "A2:E5", "note": "ARSITEKTUR KEPUTUSAN BISNIS. large display headline" },
+    { "id": "hero-subtitle", "kind": "text", "grid": "A6:E7", "note": "Indonesian executive consulting summary paragraph" },
+    { "id": "hero-cta", "kind": "control", "grid": "A8:C9", "note": "JADWALKAN PITCHING solid lacquer-black rectangular CTA button" },
+    { "id": "cell-01-tile", "kind": "chrome", "box": { "x": 0.515, "y": 0.13, "w": 0.243, "h": 0.435 }, "note": "Solid lacquer-black active tile background for pillar 01" },
+    { "id": "cell-01-text", "kind": "text", "box": { "x": 0.532, "y": 0.17, "w": 0.212, "h": 0.34 }, "note": "01 STRATEGI KORPORAT title and three deliverable bullets in white" },
+    { "id": "cell-02-text", "kind": "text", "box": { "x": 0.775, "y": 0.17, "w": 0.210, "h": 0.34 }, "note": "02 OPERASI title and two deliverable bullets on gallery-white" },
+    { "id": "matrix-h-divider", "kind": "chrome", "box": { "x": 0.515, "y": 0.560, "w": 0.485, "h": 0.015 }, "note": "Horizontal black divider between matrix rows" },
+    { "id": "matrix-v-divider", "kind": "chrome", "box": { "x": 0.752, "y": 0.565, "w": 0.014, "h": 0.435 }, "note": "Vertical black divider between lower matrix cells" },
+    { "id": "cell-03-text", "kind": "text", "box": { "x": 0.532, "y": 0.62, "w": 0.212, "h": 0.30 }, "note": "03 RISET PASAR title and two deliverable bullets on gallery-white" },
+    { "id": "cell-04-text", "kind": "text", "box": { "x": 0.775, "y": 0.62, "w": 0.210, "h": 0.30 }, "note": "04 TATA KELOLA title and two deliverable bullets on gallery-white" }
+  ]
+}
